@@ -1,0 +1,7 @@
+[task]
+name = "create-box-push-puzzle-zh"
+version = "0.1.0"
+
+[protocol]
+mode = "browser_observation"
+status = "proposed"

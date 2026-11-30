@@ -47,3 +47,10 @@ Listing a policy is not evidence that the live-pilot acceptance gates have passe
 Existing Tetris/counter versions and historical results are unchanged.
 The [local reference fixtures](../fixtures/calibration/gameplay-v1/README.md)
 exercise focused pass/fault probes, not a general or independently calibrated judge.
+
+## Box-pushing puzzle method
+
+- [Box-pushing puzzle v1](box-push-browser-pilot-v1/evaluation.md): turn-based
+  grid puzzle with single-box pushes, blocked pushes, targets, win detection,
+  move counter, undo, restart and level progression. The task metadata declares
+  `status: proposed`; no fixtures, live run or calibrated evaluation exist yet.
