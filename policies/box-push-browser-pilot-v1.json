@@ -1,0 +1,172 @@
+{
+  "schema_version": "public-policy/0.2",
+  "id": "box-push-browser-pilot-v1",
+  "task": {
+    "kind": "browser_protocol",
+    "path": "box-push-browser-pilot-v1",
+    "version": "0.1.0",
+    "instruction_sha256": "20d0996058f60990d3330ee966de1174cbe89445cf06e41556876cd526bf0b2c",
+    "rubric_sha256": "a92f9e80a29e8d17ab773223c08f398c6e18dbc7c62a0aefff74d5bbb3dc884f",
+    "verifier_sha256": "09ff0fdc70a0c4c62522f1cb4dcff450fab6fff9588d47dfb664d98f2a99ee96"
+  },
+  "prompt_mode": "full_instruction",
+  "attempt_limit": 1,
+  "timeout_seconds": 3600,
+  "allow_followups": true,
+  "allow_repairs": false,
+  "artifact_kinds": [
+    "public_url"
+  ],
+  "criteria": [
+    {
+      "id": "ready",
+      "description": "A controllable player and visible start state",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "movement",
+      "description": "One key press moves exactly one cell; walls block",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "push",
+      "description": "Moving into a free box pushes it exactly one cell",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "push-blocked",
+      "description": "A box against a wall or another box does not move, nor does the player",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "goal-state",
+      "description": "Marked targets; a box on a target visibly changes state",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "level-win",
+      "description": "All boxes on targets produces a visible win state",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "move-counter",
+      "description": "Counter increases on real moves only, not blocked ones",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "undo",
+      "description": "Undo restores the previous player, box and counter state",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "restart",
+      "description": "Restart restores the level's initial layout and counter",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "level-progression",
+      "description": "After a win, a different second level loads and is playable",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "readability",
+      "description": "Player, boxes, walls and targets remain legible",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "guidance",
+      "description": "Visible instructions match observed controls",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "feedback",
+      "description": "Visible feedback distinguishes moves, blocked pushes and wins",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "presentation",
+      "description": "Requested visual style and unobstructed desktop/mobile-size layout",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "delivery-time",
+      "description": "Observed delivery duration gated by demonstrated basic gameplay",
+      "max_score": 10,
+      "weight": 30,
+      "allow_partial": true
+    }
+  ],
+  "total_max": 100,
+  "time_score": {
+    "criterion_id": "delivery-time",
+    "full_credit_seconds": 300,
+    "required_passes": [
+      "ready",
+      "movement",
+      "push",
+      "level-win"
+    ]
+  },
+  "limitations": [
+    "Contributor method proposal; no maintainer acceptance, live run or calibrated gameplay verification is claimed.",
+    "Browser observation protocol, not an executable Harbor task or unattended creator adapter.",
+    "Only ordinary user interfaces and public documentation; no privileged backend/account data.",
+    "Numeric export checks cannot verify observation truth, control timing or subjective ratings.",
+    "Same-operator creation/evaluation is non-blind; disclose affiliation and context exposure.",
+    "Costs are reported separately and may be unknown; not comparable to historical 40/20/20/20 totals.",
+    "Remote URL/build labels are not byte-frozen game artifacts.",
+    "Evaluator configuration and core success are structural disclosures, not verified gameplay or calibrated judge accuracy.",
+    "Generation timeout scores zero; auth and measurement errors remain null."
+  ],
+  "measurement": {
+    "core_criteria": [
+      "ready",
+      "movement",
+      "push",
+      "push-blocked",
+      "goal-state",
+      "level-win",
+      "move-counter",
+      "undo",
+      "restart",
+      "level-progression"
+    ],
+    "allowed_access": [
+      "visible_ui",
+      "screenshot_only"
+    ],
+    "evaluation_budget_seconds": 1800,
+    "session_limit": 6,
+    "viewport_width": 1280,
+    "viewport_height": 800,
+    "clock": "realtime"
+  }
+}
