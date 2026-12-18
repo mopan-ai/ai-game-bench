@@ -1,0 +1,972 @@
+{
+  "schema": "capture-derivatives/1",
+  "capture_files": [
+    {
+      "source": "platformer/evidence/1797607017960-prompt_prepared.jpg",
+      "source_sha256": "7851abeb54906e08c1346449dcd46555a2fa0604fbaa0be9a83ab31d942a05c2",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/creation-prompt_prepared.webp",
+      "export_sha256": "750eaa19938d0b8270e3887b375016cf41210abafe1dc256a921d797f4845f3e",
+      "crop_xyxy": [
+        350,
+        380,
+        1100,
+        655
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607050571-generating.jpg",
+      "source_sha256": "9403e4d2db21348a79c983a86d818817c6fdedb83b320f223b1af314f002f3ce",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-generating.webp",
+      "export_sha256": "e5a050dea2fe70a46964186ee64160d6e67a93414f57471c56b5bf639122e59d",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607296653-monitor.jpg",
+      "source_sha256": "6e1038533d621972cac71f16bc0d10cdfd5ab876b6e3eff944972e0b5dfdd6f9",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor.webp",
+      "export_sha256": "2c143bcb354a1fe92fbeb6a427bbe3cb147168934e32aff42e6bac846d6af28b",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607342696-monitor.jpg",
+      "source_sha256": "68e8de0c27c2ff015e440c3755c6fec811bf0ab524d2ddc38dcaa31d4522bbd8",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-2.webp",
+      "export_sha256": "45529115c45b586e239a5b13b64109af9412367f150f5b67640bb6e09bc27f2d",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607342697-monitor.jpg",
+      "source_sha256": "f09b4e68893816145354b81090d570a3d595ca611f2a97868501d6a96cf121c0",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-3.webp",
+      "export_sha256": "55513eb1b2308f72606df9fe4cb00de20dec31f6b5a7d24f1d36208f58dd0bec",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607402144-monitor.jpg",
+      "source_sha256": "3a42072b1c4df02119c8125fe6a84a44c4e796eec6975dff3ebaffc85d0dc036",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-4.webp",
+      "export_sha256": "d33ab04967ccc5a0a3152dffac20a06ef328c7e0ac3fbdf811b678b33268967b",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607445864-monitor.jpg",
+      "source_sha256": "699ffd8344b9cbaad177ee943f270a7ea3468c3c6f58870e6ce6bc677179968a",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-5.webp",
+      "export_sha256": "80ecdc4d499116db7a4a4327a7ed1109386a16a16affc68657440cc28cc22180",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607481993-monitor.jpg",
+      "source_sha256": "d8fbbaf51844dc807fc39fb08b260adab27aba751b329d63012e53a83475e4ae",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-6.webp",
+      "export_sha256": "200b34b696fada56754904336475454c17a6e4142e871ee2671289e9c93a480a",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607515655-monitor.jpg",
+      "source_sha256": "bf7e182ccb2fb85ab76ee1e338c67f0e9c23d1c8b4fd6e7aaeb1737125a3cf12",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-7.webp",
+      "export_sha256": "391b8730068586c58a0dccfee6121c8f33960d543b8e734bd5c3aeb7af1adce5",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607549524-monitor.jpg",
+      "source_sha256": "223999c9f94a5c964815e8138a2039971a67f7a56819d6ba6e45f2e68cebbd9c",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-8.webp",
+      "export_sha256": "5014460e16c92ecd05bbeb183c723e85da8c68f3ae574367a3e4553697d5b999",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607580304-monitor.jpg",
+      "source_sha256": "7fe13435ed9de20a476b8482a9cd4035ee63a1d7f0b569016adb91564969c407",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-9.webp",
+      "export_sha256": "176a8232a47ca127d7c308e7c6a5246c0b5c89a1887c08274747bcc7ae2db8d3",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607608995-monitor.jpg",
+      "source_sha256": "f4e32de17d80fd446469d958d48d935cc4b7b2a558877132bc26b71f62c80231",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-10.webp",
+      "export_sha256": "5bd1825b1cd4b7eb6a7e69e7fb35ee090cddda5ba4fb20452ccbd6aeeb6e856b",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607637662-monitor.jpg",
+      "source_sha256": "ed4d4ad3bb801c3cd0d9ab3ce777342c2b8684906d79aec2f2e6532ca5ec3da3",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-11.webp",
+      "export_sha256": "8ce1bae489d0847c8345b1e5dcf8aafa22c69faf1f933005bbd9315f91b4141b",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607637662-monitor.jpg",
+      "source_sha256": "ed4d4ad3bb801c3cd0d9ab3ce777342c2b8684906d79aec2f2e6532ca5ec3da3",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-12.webp",
+      "export_sha256": "8ce1bae489d0847c8345b1e5dcf8aafa22c69faf1f933005bbd9315f91b4141b",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607667120-monitor.jpg",
+      "source_sha256": "088b111d79ffe509f61a769d7280267f4114b31bfc45ac943b74fead55e9e83b",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-13.webp",
+      "export_sha256": "07c5e2b91ed2c9da992a4f62df052a123f7942984ecf3051c69327ebbc8e4a70",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607673495-monitor.jpg",
+      "source_sha256": "e7636feea7b434bad0f1f2571493a0bd9723cae527782f9d211facdba6112626",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-14.webp",
+      "export_sha256": "3a1941a80064131c7e0c0ccdb6b9fdfd45caa2f4a11caa09d4b35f9378b9ece1",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607698682-monitor.jpg",
+      "source_sha256": "4e07bf0afe33fd20967f9d04bd050b24e97eb243aa8300a599fcbb84e474d664",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-15.webp",
+      "export_sha256": "8c857cc3cb8599e24401e70fea16bc3a932a7bcda5e5ef9406f1cb1852f7b6ed",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607720795-monitor.jpg",
+      "source_sha256": "f77f608acde52c24396754218e0f227f5f500d91b9570207d2a182de2c51bfa0",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-16.webp",
+      "export_sha256": "0ce8af5cc7d56e17d9978bddc49e7d02941c9c30cacf9361be6c8d4c4fcc089c",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607740006-monitor.jpg",
+      "source_sha256": "388acbf0fa1caca598ef92835caf23030666fdc289499014cbf2c9673ecce4bb",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-17.webp",
+      "export_sha256": "062dff69b3f3454de0837f727384b0dad877fd5b832a5ca4ec61bd81032ec27b",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607759185-monitor.jpg",
+      "source_sha256": "746cb4ba854557544fd2d74aed511852da0028f38e56bd09796ecbcfc90628a6",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-18.webp",
+      "export_sha256": "b086cfe09a5fd8fd0587e70d9cf5b4cffbef37e7590bb1b1d4898ac6247ebe47",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607785287-monitor.jpg",
+      "source_sha256": "100dd04158ae74d37c25157851c8c253ebe00039a952d1abece317c266a0313b",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-19.webp",
+      "export_sha256": "1b13168aa6151906249ffddb82cd5a62f9163b92d175f99b76abf88ebe696522",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607804678-monitor.jpg",
+      "source_sha256": "48161195b73365110b900efdece6373e664e91a756af18a22ef90e64dbec82ff",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-20.webp",
+      "export_sha256": "22e0f39a0094c9afb2dda08548c50c15e046507c3cdb97846e9e2d397a437f71",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607823865-monitor.jpg",
+      "source_sha256": "3014a9b59270350c82a8d6b11bd0a992514a26715dbc76aa6095a0097ea1a8cb",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-21.webp",
+      "export_sha256": "aee9767522b86546c4fc1ca42c57734e45eb17d46b8fc5531a809af374624908",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607842980-monitor.jpg",
+      "source_sha256": "1a4ee4c5949f2b1148799630cf838ac343eff17729883e910a4cd00d04087667",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-22.webp",
+      "export_sha256": "90daa54d291e815c5f02fa17eca9148d52d4dd68e3db9de48ca71a92cc7f8b3d",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607858822-monitor.jpg",
+      "source_sha256": "4fe5e2fc53f6855d7908658900501f00f4d94c31f19cba2e12cf52617b63a4e2",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-23.webp",
+      "export_sha256": "970444837d1320a921edfed1200570e1f50294288ec6e789c88bef91d19c7c11",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607871889-monitor.jpg",
+      "source_sha256": "91a4062540636cb404aa54902f9fa82522c95d556d0cce6714ec06e5a835b51f",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-24.webp",
+      "export_sha256": "86811bcf088fcd06b6aca63ad73aeb5a160aedcea1e0a10d10690376f0207947",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/evidence/1797607871889-last_active.jpg",
+      "source_sha256": "91a4062540636cb404aa54902f9fa82522c95d556d0cce6714ec06e5a835b51f",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-last_active.jpg",
+      "export_sha256": "91a4062540636cb404aa54902f9fa82522c95d556d0cce6714ec06e5a835b51f",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/evidence/1797607885035-finalizing.jpg",
+      "source_sha256": "4371a7716991aed8c785e095d01d6c799501489a9e05f4941aaa565b8857af03",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-finalizing.jpg",
+      "export_sha256": "4371a7716991aed8c785e095d01d6c799501489a9e05f4941aaa565b8857af03",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/evidence/1797607888920-finalizing_2.jpg",
+      "source_sha256": "fa7bb4a29170749b64923f5e0cfd0ee6c2ead6bb16527aeecd718c142c85b688",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-finalizing_2.jpg",
+      "export_sha256": "fa7bb4a29170749b64923f5e0cfd0ee6c2ead6bb16527aeecd718c142c85b688",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/evidence/1797607889861-ready.jpg",
+      "source_sha256": "5264604b40dac1e6af08c90706b60a2941713c41963b9b1be95c0e2278a6c8c5",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-ready.jpg",
+      "export_sha256": "5264604b40dac1e6af08c90706b60a2941713c41963b9b1be95c0e2278a6c8c5",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/evidence/1797607890962-ready_after.jpg",
+      "source_sha256": "ac283cf7fd0b0f9c819169bf3794433afcb5421e88bf40e4e027ccd66d0ca18a",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-ready_after.jpg",
+      "export_sha256": "ac283cf7fd0b0f9c819169bf3794433afcb5421e88bf40e4e027ccd66d0ca18a",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/evidence/1797608551910-usage-detail.jpg",
+      "source_sha256": "bbf618686315c839aa4499484c573181e2eb85edce004f1a6835b9bad8b6f254",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/usage.webp",
+      "export_sha256": "42c498414cf490764e7f57f2555d9a2962b89e3cd4bec40f0f0e0abd95913c2b",
+      "crop_xyxy": [
+        576,
+        0,
+        1216,
+        828
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/eval/1797608195470-s0-load.jpg",
+      "source_sha256": "41d3d8ceb1ba0f6e1ffeca27270911901e4db8807496b926bd6fb5572054cfc1",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-s0-load.webp",
+      "export_sha256": "8502f9e0e371fe8bd6247a99ca13ea8ebde93642a6c295441dfe0351e019e86b",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "platformer/eval/1797608197048-s0-wide.jpg",
+      "source_sha256": "83c11eb006eb9d157bff545302c33d263bb89483cbc54b8719e1a57129cb5eaa",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-s0-wide.jpg",
+      "export_sha256": "83c11eb006eb9d157bff545302c33d263bb89483cbc54b8719e1a57129cb5eaa",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608208355-a-right.jpg",
+      "source_sha256": "9c8a3c31860c627b6d9385b3191a39ae3f25c67ab01cae7e0b3945671c72bb46",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-right.jpg",
+      "export_sha256": "9c8a3c31860c627b6d9385b3191a39ae3f25c67ab01cae7e0b3945671c72bb46",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608208666-a-left.jpg",
+      "source_sha256": "96398d5f036e1dcecfdf5654c92bf5f5249a210d00bf9363641acc00a1c5ecd4",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-left.jpg",
+      "export_sha256": "96398d5f036e1dcecfdf5654c92bf5f5249a210d00bf9363641acc00a1c5ecd4",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608209068-a-jump.jpg",
+      "source_sha256": "1be877883f927ab4db0e6bc5c07c2ed3d784254ce64c0df13cf1d35a8cf5fcf7",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-jump.jpg",
+      "export_sha256": "1be877883f927ab4db0e6bc5c07c2ed3d784254ce64c0df13cf1d35a8cf5fcf7",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608209909-a-land.jpg",
+      "source_sha256": "91d29bde6ce2307f121d3fc5e17a10206cdf057eb9ef0b11ea41691d02ae53d5",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-land.jpg",
+      "export_sha256": "91d29bde6ce2307f121d3fc5e17a10206cdf057eb9ef0b11ea41691d02ae53d5",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608210709-a-r2.jpg",
+      "source_sha256": "22a48074d52cbd4d53c030ec97d08e51ea167f4e28d97ac80075240f9b3a1e9f",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-r2.jpg",
+      "export_sha256": "22a48074d52cbd4d53c030ec97d08e51ea167f4e28d97ac80075240f9b3a1e9f",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608211326-a-r3.jpg",
+      "source_sha256": "47eae2a3bbb192d5fff46e3a984d1f49f7cd426a963385a1a35fed1f8860a8f5",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-r3.jpg",
+      "export_sha256": "47eae2a3bbb192d5fff46e3a984d1f49f7cd426a963385a1a35fed1f8860a8f5",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608211801-a-r4.jpg",
+      "source_sha256": "3a854e7b160f814e9f7e1db8202d77868954afeed06849e8480dd772c36bdce4",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-r4.jpg",
+      "export_sha256": "3a854e7b160f814e9f7e1db8202d77868954afeed06849e8480dd772c36bdce4",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608218536-b-fall.jpg",
+      "source_sha256": "36d57f7f926ef5fd19f4e82e35900ac5e7c2344d731cb9bcf112e5c3253f4bee",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-fall.jpg",
+      "export_sha256": "36d57f7f926ef5fd19f4e82e35900ac5e7c2344d731cb9bcf112e5c3253f4bee",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608219537-b-fall2.jpg",
+      "source_sha256": "f6900e7285a2e2a1a32ec2febde169ff219e2d9712de7feb8372e85a4358f68b",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-fall2.jpg",
+      "export_sha256": "f6900e7285a2e2a1a32ec2febde169ff219e2d9712de7feb8372e85a4358f68b",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608220516-b-restart.jpg",
+      "source_sha256": "b6f1b901cd03ff1a6684d3cdc90af9cc1b7df1e8a55ffb7f946fb9246b65ea7e",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-restart.jpg",
+      "export_sha256": "b6f1b901cd03ff1a6684d3cdc90af9cc1b7df1e8a55ffb7f946fb9246b65ea7e",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608222752-c-1.jpg",
+      "source_sha256": "d44d30c41f6de343e391e278b7d84abb9bdd9f3d33cc19e83bc57ac420e8d4ed",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-c-1.jpg",
+      "export_sha256": "d44d30c41f6de343e391e278b7d84abb9bdd9f3d33cc19e83bc57ac420e8d4ed",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608223553-c-2.jpg",
+      "source_sha256": "8a549fce86ef83f11ea73afba4eb68ce750da568fad2d42accb29f64b763bea5",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-c-2.jpg",
+      "export_sha256": "8a549fce86ef83f11ea73afba4eb68ce750da568fad2d42accb29f64b763bea5",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608232681-d-0.jpg",
+      "source_sha256": "3edd0427b954c4cc7edeb569edacbdf984676d6ce99c44a5526bd549d4b3e5c2",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-d-0.jpg",
+      "export_sha256": "3edd0427b954c4cc7edeb569edacbdf984676d6ce99c44a5526bd549d4b3e5c2",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608234051-d-1.jpg",
+      "source_sha256": "adcb5b92051cf92847ba2fa188fcf2915a09cf09fc20721dd45dd83c77ac96fc",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-d-1.jpg",
+      "export_sha256": "adcb5b92051cf92847ba2fa188fcf2915a09cf09fc20721dd45dd83c77ac96fc",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608234994-d-2.jpg",
+      "source_sha256": "70c03f6049c729c3d789c6ab69efe7b8aad43ab99a9c79980b5dccde9b2258d5",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-d-2.jpg",
+      "export_sha256": "70c03f6049c729c3d789c6ab69efe7b8aad43ab99a9c79980b5dccde9b2258d5",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608243399-e-1.jpg",
+      "source_sha256": "53ec39123724a21115de20837ca1c84f56f936475239d5d69dd8a13facbcfcd3",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-e-1.jpg",
+      "export_sha256": "53ec39123724a21115de20837ca1c84f56f936475239d5d69dd8a13facbcfcd3",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608244824-e-2.jpg",
+      "source_sha256": "4661f4bbe39d61eb5f6a3d09e6bc21dd7e8e2fccb2a9752d140cf2f0d79e1c64",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-e-2.jpg",
+      "export_sha256": "4661f4bbe39d61eb5f6a3d09e6bc21dd7e8e2fccb2a9752d140cf2f0d79e1c64",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608246341-e-3.jpg",
+      "source_sha256": "f874b6741a7f27e78380a27e8fb0fd883b09da28cafbfbf9dbe8fef52718e916",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-e-3.jpg",
+      "export_sha256": "f874b6741a7f27e78380a27e8fb0fd883b09da28cafbfbf9dbe8fef52718e916",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608261512-f-1.jpg",
+      "source_sha256": "9a2465a1aaa2da9ef4297a5133d2613216c011b2d16c40f22443dda95780a80b",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-1.jpg",
+      "export_sha256": "9a2465a1aaa2da9ef4297a5133d2613216c011b2d16c40f22443dda95780a80b",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608262775-f-2.jpg",
+      "source_sha256": "f0179da95e002c1713218abf84a4b58804eab66812084601106a5f8bc5f1f31e",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-2.jpg",
+      "export_sha256": "f0179da95e002c1713218abf84a4b58804eab66812084601106a5f8bc5f1f31e",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608268825-g-1.jpg",
+      "source_sha256": "2f53bb79e490892d9e2b9c1eb5e8dfbc3ffcc37784d55982befa5b422a0661f2",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-g-1.jpg",
+      "export_sha256": "2f53bb79e490892d9e2b9c1eb5e8dfbc3ffcc37784d55982befa5b422a0661f2",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608270168-g-2.jpg",
+      "source_sha256": "9fef0b66dea59a99e06c24c9cb687998b870ceeb5f30a257c8e86db32c6f21e3",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-g-2.jpg",
+      "export_sha256": "9fef0b66dea59a99e06c24c9cb687998b870ceeb5f30a257c8e86db32c6f21e3",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608271653-g-3.jpg",
+      "source_sha256": "104229cc5a83c5bbb1e3f369c799e8c27e1f0f4db29e28fa3f627b0ae960aa86",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-g-3.jpg",
+      "export_sha256": "104229cc5a83c5bbb1e3f369c799e8c27e1f0f4db29e28fa3f627b0ae960aa86",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608289025-h-0.jpg",
+      "source_sha256": "1fdce8c5307a8062e038338b248de8dd8c00e99ce974057a9f5e3a6cac90d5c1",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-h-0.jpg",
+      "export_sha256": "1fdce8c5307a8062e038338b248de8dd8c00e99ce974057a9f5e3a6cac90d5c1",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608294562-i-1.jpg",
+      "source_sha256": "36aa4a9956fa8c80703fcd45089c53156b4103992e24645242e1bf2a63bbdd95",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-i-1.jpg",
+      "export_sha256": "36aa4a9956fa8c80703fcd45089c53156b4103992e24645242e1bf2a63bbdd95",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608295822-i-2.jpg",
+      "source_sha256": "418dc7b56bc378b388e43424a9f94365926a7403b5ed4961617cb76d7ca029ef",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-i-2.jpg",
+      "export_sha256": "418dc7b56bc378b388e43424a9f94365926a7403b5ed4961617cb76d7ca029ef",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608302012-j-win.jpg",
+      "source_sha256": "9ac11125ec7c8577d39cefc4e21224b0e0d9b678937b4a7095d6e7833caf0c67",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-j-win.jpg",
+      "export_sha256": "9ac11125ec7c8577d39cefc4e21224b0e0d9b678937b4a7095d6e7833caf0c67",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608303286-j-win2.jpg",
+      "source_sha256": "550c9a1692094979c17a1e7ba150e7c3eb7cdfd222887bf1d05aa52f372e2243",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-j-win2.jpg",
+      "export_sha256": "550c9a1692094979c17a1e7ba150e7c3eb7cdfd222887bf1d05aa52f372e2243",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608304285-j-restart.jpg",
+      "source_sha256": "8cc72745daf812bcab9240362de164bb32b1e3a69c666dcfcb90ed11a43f5de1",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-j-restart.jpg",
+      "export_sha256": "8cc72745daf812bcab9240362de164bb32b1e3a69c666dcfcb90ed11a43f5de1",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608304724-j-D.jpg",
+      "source_sha256": "ff064d560de6e1448192c70ed8be246da8fb4f82e5f7e6d41ddaea3bdb8a831d",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-j-D.jpg",
+      "export_sha256": "ff064d560de6e1448192c70ed8be246da8fb4f82e5f7e6d41ddaea3bdb8a831d",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608305125-j-A.jpg",
+      "source_sha256": "595ea8b2033a29086e1b7433fbd53865c2c2fd2d5855597968a3745bb8d39a9a",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-j-A.jpg",
+      "export_sha256": "595ea8b2033a29086e1b7433fbd53865c2c2fd2d5855597968a3745bb8d39a9a",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608305893-j-P.jpg",
+      "source_sha256": "82f05bb6e3a7a4f4e0a14838e62457f45f02ff954ad5422c5a8390095ffea45c",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-j-P.jpg",
+      "export_sha256": "82f05bb6e3a7a4f4e0a14838e62457f45f02ff954ad5422c5a8390095ffea45c",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer/eval/1797608307245-j-mobile.jpg",
+      "source_sha256": "e4ab9e2f539bd78d408dea32f1e6d569d8bf08f7cceee1fa65b3bd0ab69d13a2",
+      "source_dimensions": [
+        390,
+        844
+      ],
+      "export": "evidence/eval-j-mobile.jpg",
+      "export_sha256": "e4ab9e2f539bd78d408dea32f1e6d569d8bf08f7cceee1fa65b3bd0ab69d13a2",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "platformer//monthly-price.jpg",
+      "source_sha256": "2ee8f90d677e417a4ffd15dd58f5a8eae4c5a611bed022bff1b7d20c2ab0c524",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/monthly-price.webp",
+      "export_sha256": "f54a581df95a43318e304fa9b2af222938f02a4cfef79f67a7197f885c2d58bb",
+      "crop_xyxy": [
+        240,
+        0,
+        880,
+        560
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    }
+  ],
+  "original_stream_sha256": {
+    "creation": "cc98af376637def25b12cbcc0a37f126317227b5fbd14797a256e596da9eb6fc",
+    "evaluation": "88f0be98709e9160e117a6c4c67521b4f070ce2dd9f71e7587d76c1a05bb894b"
+  },
+  "changes": "Event IDs and sequence numbers assigned at export; events ordered by time. The usage list image is omitted because it shows unrelated projects and the account balance. Creation images before delivery keep only the conversation panel.",
+  "limits": "Hashes link exports to local originals; they do not authenticate them."
+}

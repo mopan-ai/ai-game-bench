@@ -1,0 +1,194 @@
+{
+  "schema_version": "artifact-review-assessment/1",
+  "assessed_at": "2026-12-18T15:44:10.091Z",
+  "mechanics": {
+    "ready": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Pixel-art scene, player, coins, platforms, pits and key instructions are visible.",
+      "evidence_events": [
+        "platformer-evaluation-006-s0-wide"
+      ],
+      "blocked_by": null
+    },
+    "movement": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Holding Right and Left moves and turns the player; A and D also work.",
+      "evidence_events": [
+        "platformer-evaluation-012-a-right",
+        "platformer-evaluation-017-a-left",
+        "platformer-evaluation-242-j-D",
+        "platformer-evaluation-246-j-A"
+      ],
+      "blocked_by": null
+    },
+    "jump": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Space leaves the ground and lands again.",
+      "evidence_events": [
+        "platformer-evaluation-020-a-jump",
+        "platformer-evaluation-022-a-land"
+      ],
+      "blocked_by": null
+    },
+    "solid-platforms": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "The player lands and stands on two raised platforms and on the ground.",
+      "evidence_events": [
+        "platformer-evaluation-084-e-1",
+        "platformer-evaluation-092-e-2",
+        "platformer-evaluation-148-f-2"
+      ],
+      "blocked_by": null
+    },
+    "collectibles": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Coins disappear and the counter rises from 0 to 7 of 12. A full collection was not attempted.",
+      "evidence_events": [
+        "platformer-evaluation-006-s0-wide",
+        "platformer-evaluation-012-a-right",
+        "platformer-evaluation-092-e-2",
+        "platformer-evaluation-156-g-1"
+      ],
+      "blocked_by": null
+    },
+    "fall-loss": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Walking into a pit shows an explicit Game Over panel.",
+      "evidence_events": [
+        "platformer-evaluation-034-a-r4",
+        "platformer-evaluation-035-b-fall",
+        "platformer-evaluation-037-b-fall2"
+      ],
+      "blocked_by": null
+    },
+    "goal-win": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Crossing three pits and reaching the flag shows an explicit Victory panel.",
+      "evidence_events": [
+        "platformer-evaluation-223-i-1",
+        "platformer-evaluation-228-i-2",
+        "platformer-evaluation-233-j-win"
+      ],
+      "blocked_by": null
+    },
+    "loss-restart": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "R after loss restores the start position and 0 of 12 coins.",
+      "evidence_events": [
+        "platformer-evaluation-037-b-fall2",
+        "platformer-evaluation-040-b-restart"
+      ],
+      "blocked_by": null
+    },
+    "win-restart": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "R after victory restores the start position and 0 of 12 coins; movement responds.",
+      "evidence_events": [
+        "platformer-evaluation-235-j-win2",
+        "platformer-evaluation-238-j-restart",
+        "platformer-evaluation-242-j-D"
+      ],
+      "blocked_by": null
+    }
+  },
+  "experience": {
+    "guidance": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "On-screen key hints plus restart and resume prompts match tested actions.",
+      "evidence_events": [
+        "platformer-evaluation-006-s0-wide",
+        "platformer-evaluation-035-b-fall",
+        "platformer-evaluation-249-j-P"
+      ],
+      "blocked_by": null
+    },
+    "readability": {
+      "rating": 6,
+      "status": "observed",
+      "reason": "Desktop is distinct. At 390x844 the landscape scene shrinks to a strip about 220 px high; its main labels stay legible.",
+      "evidence_events": [
+        "platformer-evaluation-006-s0-wide",
+        "platformer-evaluation-252-j-mobile"
+      ],
+      "blocked_by": null
+    },
+    "feedback": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "Coin count, loss, victory, pause and reset are explicit. Audio not assessed.",
+      "evidence_events": [
+        "platformer-evaluation-012-a-right",
+        "platformer-evaluation-035-b-fall",
+        "platformer-evaluation-233-j-win"
+      ],
+      "blocked_by": null
+    },
+    "presentation": {
+      "rating": 6,
+      "status": "observed",
+      "reason": "Coherent pixel-art desktop scene and panels; the narrow layout is only scaled down with large empty bands.",
+      "evidence_events": [
+        "platformer-evaluation-092-e-2",
+        "platformer-evaluation-252-j-mobile"
+      ],
+      "blocked_by": null
+    },
+    "visual_stability": {
+      "rating": null,
+      "status": "unobserved",
+      "reason": "Not graded, to keep the same evidence basis as earlier rounds. Session video was recorded locally and was not reviewed.",
+      "evidence_events": [],
+      "blocked_by": null
+    }
+  },
+  "time": {
+    "seconds": 867.237,
+    "started_at": "2026-12-18T15:17:02.624Z",
+    "finished_at": "2026-12-18T15:31:29.861Z",
+    "start_before_event": "platformer-creation-001-prompt_prepared",
+    "start_after_event": "platformer-creation-004-generating",
+    "finish_event": "platformer-creation-032-ready",
+    "reason": "Logged immediately before the send action to the first observed Ready state. Last active sample was about 0.9 seconds earlier. Platform-reported working time 14:10 is separate."
+  },
+  "computed": {
+    "id": "mopan-20261218-r08-platformer-artifact-review",
+    "platform": "mopan",
+    "game": "platformer",
+    "outcome": "delivered",
+    "points": 86.0433,
+    "upper": 90.0433,
+    "eligible_score": null,
+    "assessed_weight": 96.0,
+    "dimensions": {
+      "mechanics": {
+        "points": 50.0,
+        "upper": 50.0,
+        "assessed_weight": 50.0,
+        "max": 50
+      },
+      "experience": {
+        "points": 11.200000000000001,
+        "upper": 15.200000000000001,
+        "assessed_weight": 16.0,
+        "max": 20
+      },
+      "time": {
+        "points": 24.8433,
+        "upper": 24.8433,
+        "assessed_weight": 30,
+        "max": 30,
+        "observed_seconds": 867.237
+      }
+    }
+  }
+}

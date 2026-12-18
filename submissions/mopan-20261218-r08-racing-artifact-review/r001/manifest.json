@@ -1,0 +1,385 @@
+{
+  "schema_version": "artifact-review-package/1",
+  "id": "mopan-20261218-r08-racing-artifact-review",
+  "revision": 1,
+  "kind": "result",
+  "author": "haot3x (AI-assisted recording and preparation)",
+  "affiliation": "Mopan; affiliated development evaluation. Maintainer review not yet performed.",
+  "source_ref": "mopan-gpt63-astra-20261218-r08-racing",
+  "source_manifest_sha256": "1ce845e3552dd45081872339162c2a55c5162f879cb259b82a18476ad9247620",
+  "series": {
+    "id": "mopan-three-game-rounds",
+    "round_id": "r08-gpt63-astra",
+    "comparator_round_id": "r07-deepseek-v41-flash-1214",
+    "selection": "Owner requested the same three-game set on this model. One fresh generation per task; every attempt is included.",
+    "change": "Model changed to GPT-6.3 Astra. Platform changes since earlier rounds are unknown."
+  },
+  "game": "racing",
+  "outcome": "delivered",
+  "scoring_policy_sha256": "c5422cd415a855540b76cbc39e93a34196953852e9d55f0ee80dcc34f0086c20",
+  "task_reference_sha256": "8fe39ac88828e94bbc10003be48c93afaaf4b9f90bd4b6bcdd3d3a9c14382a60",
+  "prompt_file": "prompt.txt",
+  "prompt_sha256": "df5107cf8b08f88cd40b340eab486529d806babdcb2d45af7403f4e8fe5526ff",
+  "prompt_trailing_newline_omitted": true,
+  "creator": {
+    "platform": "mopan",
+    "harness_version": null,
+    "model": "gpt-6.3-astra",
+    "model_source": "visible_ui",
+    "effort": null
+  },
+  "environment": "Creation in desktop Chrome on macOS. Evaluation in an isolated Playwright 1.63.0 Chromium at 1280x800, with a 390x844 layout check. Real time, visible controls.",
+  "creation_conditions": "One attempt, new project, no repair or retry, 3600 s generation limit. All three generations were sent within seconds of each other and overlapped.  Not a claim of compliance with the referenced browser-pilot policy.",
+  "evaluator": "AI-assisted operator, same context as creation, affiliated with Mopan; no independent reviewer yet.",
+  "creation_context_hidden": false,
+  "artifact": {
+    "id": "workspace-2f7f03ff-fa41-4493-bb6d-7c86b25e5ed5",
+    "build_version": null,
+    "url": "https://mopan.ai/play/2f7f03ff-fa41-4493-bb6d-7c86b25e5ed5",
+    "access": "publicly_accessible",
+    "note": "Opened and played without login in an isolated browser. Hosted content is mutable and no build hash is claimed."
+  },
+  "creation": "creation.jsonl",
+  "evaluation": "evaluation.jsonl",
+  "assessment": "assessment.json",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "a92650fc79eedab3899feb37150575087c62e2d84eb7fc686356b91ff684a9d3",
+      "bytes": 1319
+    },
+    {
+      "path": "assessment.json",
+      "sha256": "cf2ef8e3c4454a1c339688585fdada94bc4cec2a01fb3744d398114b85d0e0a1",
+      "bytes": 6319
+    },
+    {
+      "path": "capture-provenance.json",
+      "sha256": "1bb93fb8371a52ca7dba9b4713b9166c3f14796ec4d5fb63d830de70b2ada237",
+      "bytes": 24364
+    },
+    {
+      "path": "creation.jsonl",
+      "sha256": "f8709037d5fe7393867643a38a5d38b4848ab030450fec7858dad7339f472479",
+      "bytes": 5720
+    },
+    {
+      "path": "credit-valuation.json",
+      "sha256": "32c7ad74a79d7ae7321ec443bf6a3b383832505b11b6902e3271a2cb04c3a38d",
+      "bytes": 736
+    },
+    {
+      "path": "evaluation.jsonl",
+      "sha256": "98bb83a96dec55b5d889cc7c10edd505b8b3fa013cce6cc79a828216237dcb93",
+      "bytes": 40246
+    },
+    {
+      "path": "evidence/creation-generating.webp",
+      "sha256": "cfef9c9eb8ba69e98c228ede2b85d1564350380996cf51dfc1847e85e0dace4a",
+      "bytes": 10902
+    },
+    {
+      "path": "evidence/creation-monitor-10.webp",
+      "sha256": "c57a524c7d6740868f42c5380a8550249870444b6338e0b52958c8493c694aeb",
+      "bytes": 10994
+    },
+    {
+      "path": "evidence/creation-monitor-11.webp",
+      "sha256": "63e4996f3123775830ecc0fc8d6f80f6a16c52082fefe8bcf2918ad787e7b56e",
+      "bytes": 12772
+    },
+    {
+      "path": "evidence/creation-monitor-12.webp",
+      "sha256": "63e4996f3123775830ecc0fc8d6f80f6a16c52082fefe8bcf2918ad787e7b56e",
+      "bytes": 12772
+    },
+    {
+      "path": "evidence/creation-monitor-2.webp",
+      "sha256": "7b3e183aa3202963ffc40c5fc2e6b1fc7c081900df682cb076bc03a47487b0f4",
+      "bytes": 9792
+    },
+    {
+      "path": "evidence/creation-monitor-3.webp",
+      "sha256": "7b3e183aa3202963ffc40c5fc2e6b1fc7c081900df682cb076bc03a47487b0f4",
+      "bytes": 9792
+    },
+    {
+      "path": "evidence/creation-monitor-4.webp",
+      "sha256": "01764bb3400b711735f785d75a4c06706273d19f333a424c7f26d4912053eb0e",
+      "bytes": 9776
+    },
+    {
+      "path": "evidence/creation-monitor-5.webp",
+      "sha256": "b794f4b736067ab0c5dd92f5c91f0e12f63b9b6ab12f0e288c9a1f3b6fd885cd",
+      "bytes": 9794
+    },
+    {
+      "path": "evidence/creation-monitor-6.webp",
+      "sha256": "d61b2bb2a45c6ec750801ab61ce52a6612efcd4d13e32164ee6a705afa7089b8",
+      "bytes": 10112
+    },
+    {
+      "path": "evidence/creation-monitor-7.webp",
+      "sha256": "8ddd82e9559a3e924d12899be0de21c3bc5bc536c2830dd944616d6161b03ce6",
+      "bytes": 10108
+    },
+    {
+      "path": "evidence/creation-monitor-8.webp",
+      "sha256": "52c39e236882512248e43f1dd8ffe0aa5f5173d491cd7e502f09857c4850e8c7",
+      "bytes": 10128
+    },
+    {
+      "path": "evidence/creation-monitor-9.webp",
+      "sha256": "85d42847461dcd13725ef0d11ce7378978dda668e46b33463dcb36beb6117867",
+      "bytes": 10994
+    },
+    {
+      "path": "evidence/creation-monitor.webp",
+      "sha256": "6d987194d88d7c427b682cd1e5e769704a26710e7aff6c1f3d89c2cf5684d315",
+      "bytes": 9548
+    },
+    {
+      "path": "evidence/creation-prompt_prepared.webp",
+      "sha256": "9c9f33398ca76ed581b9cd8068476c4be9f675d583c50efd330f08ea537920ec",
+      "bytes": 49794
+    },
+    {
+      "path": "evidence/creation-ready.jpg",
+      "sha256": "513276cbfb9ca4ba2ee6d7564b5de6cee57b37c57861da251aeb9432666e5eb6",
+      "bytes": 41306
+    },
+    {
+      "path": "evidence/creation-ready_detail.png",
+      "sha256": "829bda613840eff32935baaefb773cd45b28675395a2d60d95719a94087acc50",
+      "bytes": 130061
+    },
+    {
+      "path": "evidence/eval-a-1500.jpg",
+      "sha256": "e465bfb63507c56aa48b9134327e3fb2389d447727c951fae2223f9661019d15",
+      "bytes": 158384
+    },
+    {
+      "path": "evidence/eval-a-3000.jpg",
+      "sha256": "3d23e6c969cfeae3d36f54aa26dcb3d14567cb20aa13d90a541077596d416a8f",
+      "bytes": 171721
+    },
+    {
+      "path": "evidence/eval-a-brake.jpg",
+      "sha256": "ce18d6b6e61926eda92c436d2dbeb94e71bda123f1c9410b0dc50ff8ae7d4027",
+      "bytes": 150375
+    },
+    {
+      "path": "evidence/eval-a-brake2.jpg",
+      "sha256": "131d703c3c1744fb523e65ac708f3355de9fa4c34809e703b14285a450114441",
+      "bytes": 149960
+    },
+    {
+      "path": "evidence/eval-a-reset.jpg",
+      "sha256": "23ffc20042a94aa0676e5dc44453b681d3744dfa4c20406bf9313a2bed695f19",
+      "bytes": 160954
+    },
+    {
+      "path": "evidence/eval-l-1.jpg",
+      "sha256": "cc3a358e26ee446a3c0e865696c1b5df0b4f6a1e0c3ec90e204eb40bc11bde31",
+      "bytes": 126844
+    },
+    {
+      "path": "evidence/eval-l-2.jpg",
+      "sha256": "e6e8e99ecb02d13a878c0785c9d40eb0436843de6e02c9684c3c5df82a455951",
+      "bytes": 128221
+    },
+    {
+      "path": "evidence/eval-l-3.jpg",
+      "sha256": "ba47f90d74ddd67430ccc8227cd5f0dd4837387e2da8a40a4ade30f6ea4a8876",
+      "bytes": 120223
+    },
+    {
+      "path": "evidence/eval-l-4.jpg",
+      "sha256": "07aefda9ca6d0fa43c42dff493396183146a43cc0c632e19bf5e6c68130bf8fa",
+      "bytes": 123699
+    },
+    {
+      "path": "evidence/eval-l-5.jpg",
+      "sha256": "1125b22a875beada1e0f4f81a504e7325564c8d01c2506ab1c5c8e80745c633f",
+      "bytes": 128658
+    },
+    {
+      "path": "evidence/eval-l-6.jpg",
+      "sha256": "10eb476a2469a80d4bfb0aaa4764a3cccb1c554a74fe4b65aaee003737f9e3c8",
+      "bytes": 114663
+    },
+    {
+      "path": "evidence/eval-m-1.jpg",
+      "sha256": "eebd53752455afce0b0fb6ca8a65b768d29ba984b6d6ae2648e3cb5121b0a088",
+      "bytes": 143415
+    },
+    {
+      "path": "evidence/eval-m-2.jpg",
+      "sha256": "aae94785a047035d880302680800d0a344199853f928231ad2a953284e26597f",
+      "bytes": 137072
+    },
+    {
+      "path": "evidence/eval-m-3.jpg",
+      "sha256": "4c818d58d8ad8a0b784923b763d18f042ea950ac4e3a23d8ab7e4655da8a9e7d",
+      "bytes": 137039
+    },
+    {
+      "path": "evidence/eval-m-4.jpg",
+      "sha256": "eec4cc7b1a5af1d5df3d14b64cef92a5fbfd800de925b76d74c9f752c0c09174",
+      "bytes": 136945
+    },
+    {
+      "path": "evidence/eval-m-restart.jpg",
+      "sha256": "e513a350e14dc0895a4596792e9ac41cc84c36918472e4c36a189cbf35ef216b",
+      "bytes": 161890
+    },
+    {
+      "path": "evidence/eval-n-left.jpg",
+      "sha256": "e969fbf7daa321dd1aa0853bc9dd5b9b6ffa68a45db0ca58b6efa0e3478fd3b0",
+      "bytes": 123861
+    },
+    {
+      "path": "evidence/eval-n-midreset.jpg",
+      "sha256": "81109cb36c59b4945c43dbcbfd02412141b3ba48ead57e952a863188b31a00c5",
+      "bytes": 162392
+    },
+    {
+      "path": "evidence/eval-n-mobile.jpg",
+      "sha256": "15078d1852df8815dd7e2e270264348b0718ccd827c0625a27efd273f7ee1577",
+      "bytes": 66435
+    },
+    {
+      "path": "evidence/eval-n-mobile2.jpg",
+      "sha256": "4203d8cff71d58911cc19d090cf1abefb04201916cda1d83ce67d85d91c63ea4",
+      "bytes": 60013
+    },
+    {
+      "path": "evidence/eval-n-ramL.jpg",
+      "sha256": "091b095373d861abdf3aeab9157c6e4a2ae495be6d0e0bf9db94327ac5d26245",
+      "bytes": 115595
+    },
+    {
+      "path": "evidence/eval-n-ramR.jpg",
+      "sha256": "96fa6a1428f2cff1626ef410cf4fbf0116756493f01d857e617c9caf554230c8",
+      "bytes": 125160
+    },
+    {
+      "path": "evidence/eval-n-recross.jpg",
+      "sha256": "79199b65fd092884a4de0cd5cd748e0b3fdd58177543ca66721f2e70275e4498",
+      "bytes": 128775
+    },
+    {
+      "path": "evidence/eval-n-rev.jpg",
+      "sha256": "7da485d99c322d30f04da8752d35e2545514dc4cbfbe41ef434245c0b84a7110",
+      "bytes": 133202
+    },
+    {
+      "path": "evidence/eval-n-rev2.jpg",
+      "sha256": "20a4f1e54407285059047914332fd89f5889d1986cec1d41755fd8efa1f71092",
+      "bytes": 133252
+    },
+    {
+      "path": "evidence/eval-n-right.jpg",
+      "sha256": "29f3fe64dc23169df7e1e8dd990e5618dc7a71999770c3c60737a00fcaf74bea",
+      "bytes": 128588
+    },
+    {
+      "path": "evidence/eval-s0-load.webp",
+      "sha256": "ea6b9b24eacc42766f5febe662ec99d233cdde1f8bf21402811a400049ad5207",
+      "bytes": 134668
+    },
+    {
+      "path": "evidence/eval-s0-wide.jpg",
+      "sha256": "c7e84bca9c6ab2d538a43a41b0a3c6ef5918b194d4bec17deb68a8274bacd8b7",
+      "bytes": 160258
+    },
+    {
+      "path": "evidence/eval-u-1.jpg",
+      "sha256": "eb1d2470eeb2564708ab951aac799167e8b54abc838fd7f211a83bf1d31b2aad",
+      "bytes": 112910
+    },
+    {
+      "path": "evidence/eval-u-2.jpg",
+      "sha256": "f1fa6a0de3bc3e7735bdafb94c1b499cfec69d21a7c9144a7376622bca430660",
+      "bytes": 113808
+    },
+    {
+      "path": "evidence/eval-u-3.jpg",
+      "sha256": "9fb7749dfb902a3c8c23c0a6704b0f5a19126e16e61b812761bf1cbf423dad8d",
+      "bytes": 121393
+    },
+    {
+      "path": "evidence/eval-u-4.jpg",
+      "sha256": "bb2b615a05806b3ba7e68fb540854370bd20c3a328edcc3e0716eb68002704b1",
+      "bytes": 132905
+    },
+    {
+      "path": "evidence/monthly-price.webp",
+      "sha256": "f54a581df95a43318e304fa9b2af222938f02a4cfef79f67a7197f885c2d58bb",
+      "bytes": 22262
+    },
+    {
+      "path": "evidence/usage.webp",
+      "sha256": "3e0cf581beeca6ba591bdd1624426da7c69a4f1cbefeb0604c0d0c72997e58b5",
+      "bytes": 20434
+    },
+    {
+      "path": "prompt.txt",
+      "sha256": "df5107cf8b08f88cd40b340eab486529d806babdcb2d45af7403f4e8fe5526ff",
+      "bytes": 767
+    }
+  ],
+  "external_evidence": [],
+  "costs": [
+    {
+      "kind": "credit_value",
+      "component": "creator",
+      "amount": 1.534464,
+      "currency": "USD",
+      "basis": "Hero monthly renewal price USD9.99/20000 credits. Project total includes billed media. Credit valuation, not cash paid or supplier cost.",
+      "evidence": [
+        "credit-valuation.json",
+        "evidence/usage.webp",
+        "evidence/monthly-price.webp"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "component": "operator",
+      "amount": null,
+      "currency": null,
+      "basis": "Not measured",
+      "evidence": []
+    },
+    {
+      "kind": "unknown",
+      "component": "evaluator",
+      "amount": null,
+      "currency": null,
+      "basis": "Not measured",
+      "evidence": []
+    }
+  ],
+  "publication": {
+    "public_release_confirmed": true,
+    "rights_confirmed": true,
+    "sensitive_data_checked": true,
+    "all_attempts_disclosed": true,
+    "license": "CC-BY-4.0",
+    "redactions": [
+      "Crops remove account details, unrelated projects and the account balance. See capture-provenance.json."
+    ],
+    "capture_gaps": [
+      "Visual stability was not graded.",
+      "Full internal model and tool trajectory is unavailable."
+    ],
+    "limitations": [
+      "Affiliated, unblinded review by the creation operator; not calibrated independent verification.",
+      "One generation per task; no variance estimate.",
+      "Retrospective 50/20/30 artifact review, not a browser-pilot policy result.",
+      "One lap was driven by a helper that read only screenshots and pressed ordinary keys. It did not read game state.",
+      "The car could not be reversed or turned around in testing, so wrong-order checkpoint crossing was not exercised.",
+      "The composer screenshot before sending was recovered from the session transcript, because it was not saved to disk at capture."
+    ]
+  }
+}
