@@ -1,0 +1,196 @@
+{
+  "schema_version": "artifact-review-assessment/1",
+  "assessed_at": "2026-12-18T15:44:09.688Z",
+  "mechanics": {
+    "ready": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "The track, car, timer, checkpoint counter, minimap and key instructions render; holding W starts a countdown.",
+      "evidence_events": [
+        "racing-evaluation-006-s0-wide",
+        "racing-evaluation-011-a-1500"
+      ],
+      "blocked_by": null
+    },
+    "acceleration": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Holding W raises the speed readout from 0 to 54 km/h with visible forward travel.",
+      "evidence_events": [
+        "racing-evaluation-011-a-1500",
+        "racing-evaluation-013-a-3000"
+      ],
+      "blocked_by": null
+    },
+    "braking": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Holding S brings the car from 54 km/h to a stop. No deceleration-rate claim.",
+      "evidence_events": [
+        "racing-evaluation-013-a-3000",
+        "racing-evaluation-017-a-brake"
+      ],
+      "blocked_by": null
+    },
+    "steering": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Left and Right turn the car to the matching side; a full lap with bends was completed.",
+      "evidence_events": [
+        "racing-evaluation-072-n-left",
+        "racing-evaluation-078-n-right",
+        "racing-evaluation-047-m-2"
+      ],
+      "blocked_by": null
+    },
+    "follow-camera": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Third-person view stays behind the car through changing headings.",
+      "evidence_events": [
+        "racing-evaluation-033-l-1",
+        "racing-evaluation-035-l-2",
+        "racing-evaluation-039-l-4",
+        "racing-evaluation-043-l-6"
+      ],
+      "blocked_by": null
+    },
+    "track-bounds": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Sustained steering into the left and right barriers keeps the car on the track and slows it.",
+      "evidence_events": [
+        "racing-evaluation-074-n-ramL",
+        "racing-evaluation-080-n-ramR",
+        "racing-evaluation-153-u-1",
+        "racing-evaluation-186-u-2"
+      ],
+      "blocked_by": null
+    },
+    "ordered-checkpoints": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Crossing the start line at 0/3 does not finish. A normal lap advances 1, 2, 3 and then shows Finish. The car could not be reversed or turned around, so wrong-order crossing was not reachable.",
+      "evidence_events": [
+        "racing-evaluation-017-a-brake",
+        "racing-evaluation-037-l-3",
+        "racing-evaluation-039-l-4",
+        "racing-evaluation-043-l-6"
+      ],
+      "blocked_by": null
+    },
+    "lap-finish": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "After 3/3, crossing the line shows Lap Complete 00:40.349, unchanged in later samples.",
+      "evidence_events": [
+        "racing-evaluation-045-m-1",
+        "racing-evaluation-047-m-2",
+        "racing-evaluation-049-m-3",
+        "racing-evaluation-051-m-4"
+      ],
+      "blocked_by": null
+    },
+    "restart": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "R after finishing and mid-race restores the grid position, zero timer and 0/3.",
+      "evidence_events": [
+        "racing-evaluation-054-m-restart",
+        "racing-evaluation-086-n-midreset"
+      ],
+      "blocked_by": null
+    }
+  },
+  "experience": {
+    "guidance": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "Persistent key hints, a hold-to-start prompt, a target list and a minimap match tested actions.",
+      "evidence_events": [
+        "racing-evaluation-006-s0-wide",
+        "racing-evaluation-037-l-3"
+      ],
+      "blocked_by": null
+    },
+    "readability": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "HUD, barriers and checkpoints are distinct; 390x844 reflows the HUD without clipping it.",
+      "evidence_events": [
+        "racing-evaluation-035-l-2",
+        "racing-evaluation-089-n-mobile"
+      ],
+      "blocked_by": null
+    },
+    "feedback": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "Speed, gear, gate notices, lit key hints and the finish panel respond clearly. Audio not assessed.",
+      "evidence_events": [
+        "racing-evaluation-039-l-4",
+        "racing-evaluation-047-m-2",
+        "racing-evaluation-072-n-left"
+      ],
+      "blocked_by": null
+    },
+    "presentation": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "Coherent low-poly coastal circuit, car and HUD in both layouts.",
+      "evidence_events": [
+        "racing-evaluation-035-l-2",
+        "racing-evaluation-043-l-6",
+        "racing-evaluation-092-n-mobile2"
+      ],
+      "blocked_by": null
+    },
+    "visual_stability": {
+      "rating": null,
+      "status": "unobserved",
+      "reason": "Not graded, to keep the same evidence basis as earlier rounds. Session video was recorded locally and was not reviewed.",
+      "evidence_events": [],
+      "blocked_by": null
+    }
+  },
+  "time": {
+    "seconds": 644.555,
+    "started_at": "2026-12-18T15:17:02.565Z",
+    "finished_at": "2026-12-18T15:27:47.120Z",
+    "start_before_event": "racing-creation-001-prompt_prepared",
+    "start_after_event": "racing-creation-004-generating",
+    "finish_event": "racing-creation-017-ready",
+    "reason": "Logged immediately before the send action to the first observed Ready state. Last active sample was about 29.5 seconds earlier. Platform-reported working time 10:11 is separate."
+  },
+  "computed": {
+    "id": "mopan-20261218-r08-racing-artifact-review",
+    "platform": "mopan",
+    "game": "racing",
+    "outcome": "delivered",
+    "points": 89.66768181818182,
+    "upper": 93.66768181818182,
+    "eligible_score": null,
+    "assessed_weight": 96.0,
+    "dimensions": {
+      "mechanics": {
+        "points": 50.0,
+        "upper": 50.0,
+        "assessed_weight": 50.0,
+        "max": 50
+      },
+      "experience": {
+        "points": 12.8,
+        "upper": 16.8,
+        "assessed_weight": 16.0,
+        "max": 20
+      },
+      "time": {
+        "points": 26.86768181818182,
+        "upper": 26.86768181818182,
+        "assessed_weight": 30,
+        "max": 30,
+        "observed_seconds": 644.555
+      }
+    }
+  }
+}

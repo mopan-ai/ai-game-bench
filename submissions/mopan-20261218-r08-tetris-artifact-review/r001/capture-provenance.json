@@ -1,0 +1,1093 @@
+{
+  "schema": "capture-derivatives/1",
+  "capture_files": [
+    {
+      "source": "tetris/evidence/1797607017960-prompt_prepared.jpg",
+      "source_sha256": "cf20a1d0164851d029ee61c4d83e9912f3143a176a01afde12e88a012e7beaec",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/creation-prompt_prepared.webp",
+      "export_sha256": "1926c1bf89d7b2876fefcb85ce89fcaf04a939f9093bfe336a2f38121ded0d36",
+      "crop_xyxy": [
+        350,
+        380,
+        1100,
+        655
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607039895-generating.jpg",
+      "source_sha256": "9f1a256843ee55ece0da92067ffcb25283eab37fc17f6aa5784897457d4571ff",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/creation-generating.webp",
+      "export_sha256": "5cb395d3d8749cc9d5de139337e7a97fb047061cf9f8cbf66b4ec13fc1b482fc",
+      "crop_xyxy": [
+        0,
+        0,
+        371,
+        828
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607050570-generating.jpg",
+      "source_sha256": "90fbb301d5e660b88b71e9f3bfd96ed6d8186791be4f0257bed904fbd3dc9708",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-generating-2.webp",
+      "export_sha256": "5ea1a6d3efd8972e174fd50212ab0944cca46a653ceb431d30db65536393355c",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607296652-clarification.jpg",
+      "source_sha256": "600d00df5995e2982b029a2283a4438469177934d3029db574253c7bd366e95a",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-clarification.webp",
+      "export_sha256": "b57fedf8173ddeb8164027d526c3b9eb7ef602bd1ee5b25fa8fa333dfc1f8afb",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607313138-clarification_selected.jpg",
+      "source_sha256": "5dd391837546247bd18e9b9bb8b2364d8f517389eb409b31ad7b007ff1471aea",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-clarification_selected.webp",
+      "export_sha256": "f0a8dc84467b19d3910147649221e8fb28aaa362648dd0f3aca09b3ad45fa20c",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607313138-clarification_sent.jpg",
+      "source_sha256": "1b526be13a8e95084de2465b3ecea9f720d76e65138ce342c6f13e67b295b017",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/creation-clarification_sent.webp",
+      "export_sha256": "bb9d99bcdf2238c33af73c29695d2f5ffd362ed9a53dbf16d6a47c2505de8cab",
+      "crop_xyxy": [
+        0,
+        0,
+        371,
+        828
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607302428-clarification_text.png",
+      "source_sha256": "f124aac329957bca55266b0f76f2b77d0eed67b99fdaa67f2ea5183d9e05809f",
+      "source_dimensions": [
+        720,
+        920
+      ],
+      "export": "evidence/creation-clarification_text.png",
+      "export_sha256": "f124aac329957bca55266b0f76f2b77d0eed67b99fdaa67f2ea5183d9e05809f",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "tetris/evidence/1797607342695-monitor.jpg",
+      "source_sha256": "f2bdb60371d64b928ccb1ca235ad1111d56f0801777fa442f9eaffe645592067",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor.webp",
+      "export_sha256": "d4f6fad13d7cf21c297336a47ffe7e3b1d9eddc06f309477dc45824228fe75e0",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607342696-monitor.jpg",
+      "source_sha256": "b23148a7249994f8455b32106b6ea996b383a98d4a8ddbe0f5a75b59c3b5dc58",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-2.webp",
+      "export_sha256": "58b83f474970c23950edf322e4856e2316e9a35f12431c7e547e427870a41efe",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607402144-monitor.jpg",
+      "source_sha256": "d9798571e68ad34589dced3ba7ce5d2ad22614725b818cc188a7df764e15a8ae",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-3.webp",
+      "export_sha256": "eab696fa2cc2b1d88e58745a52cf6341c32083319718f0126a3bca3db5bcb129",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607445864-monitor.jpg",
+      "source_sha256": "55c545fec9d498ac315a82d1e0df69f4ef4b99dc5766851eb432248f3587aaa9",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-4.webp",
+      "export_sha256": "18b3655d39a397e320e23622866e5a9d94c64fd91eaa4ae772056c6a3e7c80d4",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607481993-monitor.jpg",
+      "source_sha256": "e5ba6db3023a9319eda5240de3038d6b6133940a43e29140d4bd20eef8b0ed1e",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-5.webp",
+      "export_sha256": "cce0445e91718b2b487557bfaacffc674a7365f82a09edcd0d7a2dae5582ba5d",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607515654-monitor.jpg",
+      "source_sha256": "eb1a1b23270b2164f883eaa25ef87354ed8199de792a764c61b9af1654ef223a",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-6.webp",
+      "export_sha256": "b060d7b2e0522a4e9d3125de7adda135ddcb0236c059669ba47d9fa26c07adc0",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607549523-monitor.jpg",
+      "source_sha256": "c761c4ec5a2497ec133b506aae627e082c5a21eb78bde1e7807d7861fc1b2a8d",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-7.webp",
+      "export_sha256": "a2ccc2ace089a168326eba10f8ffa67d435187fb5bb6838632a133777eb97c74",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607580304-monitor.jpg",
+      "source_sha256": "d0a4eecc6c60adedf2fe64dbd71528eba880eb25d5e1b5cfbff7d0059a5595dd",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-8.webp",
+      "export_sha256": "e8250a318362e22bdd5801ac47d179837c84977ef9a098c9a5aa9249d898eb9d",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607608994-monitor.jpg",
+      "source_sha256": "69f322f9bd375351bb2dabfb2ad6f4b3ba198d990c9afe92212c1314d84faa65",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-9.webp",
+      "export_sha256": "cb082f7d1c52dce6397919db8f682332d38ac344cb9b0f11bf04bc20edee5d9c",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607637661-monitor.jpg",
+      "source_sha256": "749cc46cc6e3a87638432c3bc2fca119c307c6418951a72ed15c260275e90461",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-10.webp",
+      "export_sha256": "433d60db8e676991ddcf656dd0cd58458cc11d59c5181a755d9f528ea0a14708",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607637661-monitor.jpg",
+      "source_sha256": "749cc46cc6e3a87638432c3bc2fca119c307c6418951a72ed15c260275e90461",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-11.webp",
+      "export_sha256": "433d60db8e676991ddcf656dd0cd58458cc11d59c5181a755d9f528ea0a14708",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607667120-monitor.jpg",
+      "source_sha256": "9445fd9abd2abc0821ab41a316432b8d51cb44356d1eb083f1f7bb93a2f3dc45",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-12.webp",
+      "export_sha256": "6758a26f878d2ea3571720f806fd59dd90caf3131a0f5c21e053f25134b267f3",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/evidence/1797607672450-last_active.jpg",
+      "source_sha256": "1fa9afd816bade003e634de165a8e73ebd013dd24fcdd73791d9b59f2267e528",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-last_active.jpg",
+      "export_sha256": "1fa9afd816bade003e634de165a8e73ebd013dd24fcdd73791d9b59f2267e528",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "tetris/evidence/1797607674519-finalizing.jpg",
+      "source_sha256": "1ac6702315411d4b1cdb7f6cccb5aceaacb4b1c91a13bbb57419a7915bfd813a",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-finalizing.jpg",
+      "export_sha256": "1ac6702315411d4b1cdb7f6cccb5aceaacb4b1c91a13bbb57419a7915bfd813a",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "tetris/evidence/1797607681674-ready.jpg",
+      "source_sha256": "2ec887ae737d33dff80a3746f3ce5f4ba9c2503398f60929fecaf3de7adf5482",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/creation-finalizing-2.jpg",
+      "export_sha256": "2ec887ae737d33dff80a3746f3ce5f4ba9c2503398f60929fecaf3de7adf5482",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "tetris/evidence/1797607707075-ready_check.jpg",
+      "source_sha256": "042c511b49536ce35c2c7f53c8342331cd41e77fd28c860adbf0843b4adf5aff",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-ready.jpg",
+      "export_sha256": "042c511b49536ce35c2c7f53c8342331cd41e77fd28c860adbf0843b4adf5aff",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "tetris/evidence/1797608565038-usage-detail.jpg",
+      "source_sha256": "2ff53df2c4b5e3a7f142a70ee826634647f194db5c20503195e68e1d83233861",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/usage.webp",
+      "export_sha256": "d87a82c87f14f321be4ad457303063b065ec2bc433f877f0445c700238e96754",
+      "crop_xyxy": [
+        576,
+        0,
+        1216,
+        828
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608187992-s0-load.jpg",
+      "source_sha256": "ab854cc63be1aad659c8c057a19847fe173795faa17bdea1e3e441ec209c39ab",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-s0-load.webp",
+      "export_sha256": "4fe6389bfce9ed060ce2a005582573a4d8c6117cdd19f5eff4d3b08d1ac65834",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608189642-s0-wide.jpg",
+      "source_sha256": "86957aed6acedc94d206659dca393860b61afcda62b999d801667b91929313ad",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-s0-wide.jpg",
+      "export_sha256": "86957aed6acedc94d206659dca393860b61afcda62b999d801667b91929313ad",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "tetris/eval/1797608308732-a-space.jpg",
+      "source_sha256": "61ecce8890915ad683f9d39321930261285ecb4b91bee50d95cf5d733305a257",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-space.webp",
+      "export_sha256": "e4d949a59fd6f81f5e2e1d855733c3650b9adab74d70d3a33fe1e76552028201",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608310400-a-grav.jpg",
+      "source_sha256": "8636978544d8cd7803dfb5c40c1c6fa88249c60d3ebe3f51e4e9f53914c45662",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-grav.webp",
+      "export_sha256": "81703a5a93e703595807623902cf10fd16445bda8176e501f6a322c39bb2c527",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608310769-a-L1.jpg",
+      "source_sha256": "f0840a52a90ba9821367114ae2f0ef895d662b88eb42738cdf8fb837e4576f52",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-L1.webp",
+      "export_sha256": "d1af3e42c0f685918327c818986cc213278caa60bef00d4e0f616fffece8daef",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608311158-a-rot.jpg",
+      "source_sha256": "e0825fdc7e413e75eb7c3a366afdee0aec65d0f36eed94a74f2f3623eff98e43",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-rot.webp",
+      "export_sha256": "5cb35099532d61702a2e9528eda9f81ab7fc57a8696459dda026e97b89f67dfc",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608312170-a-lwall.jpg",
+      "source_sha256": "5bd0ad5ddd20c7e5efe3151acfc6b3c7b9d0ef024edbef96eb69821bce154da7",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-lwall.webp",
+      "export_sha256": "88e1c01980000248ed2f3810793462abcdbf1a7730187a9eb37950b75257a6f1",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608313489-a-rwall.jpg",
+      "source_sha256": "341c8f2cbdf01ad514435926a452ad2662b2e2203b983179b2e8759c0b7ad6d3",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-rwall.webp",
+      "export_sha256": "ea884515ef1e5f94281743057a207037c08fbc18c31e4580c66a0ff6e278cb86",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608320798-b-start.jpg",
+      "source_sha256": "07b1109ffb47b5abe0a3e03429ab932cafabe186bcb0800658ab18023c018ba2",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-start.webp",
+      "export_sha256": "133b136ed65fb7d256c746e10dd91c634f45b72d51bc007783d916173485a71e",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608322443-b-grav.jpg",
+      "source_sha256": "aec6a6c5910c2f474cc9b9a28bc692066f439d3d81290bbd10d95225516d313c",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-grav.webp",
+      "export_sha256": "ef4c1325fc6cd0f0749b353d628bc9c19b0adc94f69900feadac710428f98703",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608322755-b-L1.jpg",
+      "source_sha256": "3b07d198956f3bac67582e18d500f70132d22b999c18ac26b81d7e10c3ebd105",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-L1.webp",
+      "export_sha256": "4b9297b0d0cde615f1641cac89ad79f55190af70344fa866f95de1411ad2edca",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608323042-b-rot.jpg",
+      "source_sha256": "5dea495a4a7edf187b3111df8553ac8e550a87ef126710f09285143cc4781ce6",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-rot.webp",
+      "export_sha256": "1b92405391af8332b642befb79ca41ffd01d9d761e6b956a2b9c1554c25a3593",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608323506-b-back.jpg",
+      "source_sha256": "4ec06febb065ae5bf2e9eab68b2a7070ac1608ae24606b3e8229e283be60d6b4",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-back.webp",
+      "export_sha256": "7026b9c2deb745ebf49df029071b99aca035a157831107d2d42f91bbd3e5654d",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608323850-b-drop.jpg",
+      "source_sha256": "341fa5cbfe5fd7d496f314ed246b72927f7597f50503d54d2eb3f2728c4cc523",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-drop.webp",
+      "export_sha256": "36bcd2352c78f1bb59195fb8a4c1e2150063fa852bca619a46d93005233885ed",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608324848-b-after.jpg",
+      "source_sha256": "2edf6da5e6d4ddb71f1ce7d79fe461e9e77af2aaff8bc9927cdc24f198e799c8",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-b-after.webp",
+      "export_sha256": "4af3889642c533106a4d053b0429bccb3602b74e1bea3a575539408a671144c4",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608331593-c-lwall.jpg",
+      "source_sha256": "0e9fd44af056b562f59af404a295ffd0e122431ba409c0fb60d11fc6869a0b39",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-c-lwall.webp",
+      "export_sha256": "d20595035fccb58464a0f164c7952d522a8aa4fd8dfdab4e25c4a38cb9a4f45a",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608332932-c-rwall.jpg",
+      "source_sha256": "e7e64c23639418965e1f62a3b49a8e214a4cd39f1b948a0563bf7593b8673584",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-c-rwall.webp",
+      "export_sha256": "86b240ac6946e2d87779a4f6776dc07c4cf5605ec003098bca33c7b6cb137488",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608333572-c-soft.jpg",
+      "source_sha256": "f8a7233c7969d96bd23cc6fc3f4067647c053d117ffd33a52ec07c150e3c836d",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-c-soft.webp",
+      "export_sha256": "e4750a480057ae8a8b159b62e6b7b032641c16318a53232066e379c91d5c4d48",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608334256-c-pause.jpg",
+      "source_sha256": "c0d902d19761216f1eba3f059bb3ec95baef477700c4c0c1c6031d822205ac00",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-c-pause.webp",
+      "export_sha256": "a5fcbdf920ab0195ee553737b6ef9c03da15210324b622a8916cb399810215f1",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608335741-c-resume.jpg",
+      "source_sha256": "6f9785015ab54d6b3b587a109e4874a2e731f5958f8c7b5ae3069dcad36d2885",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-c-resume.webp",
+      "export_sha256": "b52723932fb47653280101d4bae0d7ede75069f94ed3be6a7e596f74ef731b26",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608336977-c-stack.jpg",
+      "source_sha256": "dd08faade1642c22530924cc1073fb2b3ffe401c4acf0608ae1adab5efe75551",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-c-stack.webp",
+      "export_sha256": "c3c09d1676d37a8ee23e2f71dd9a8959b8feb4519b368626cebd075d11bf7f38",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608344358-d-1.jpg",
+      "source_sha256": "6bc08726db3f029328d9f106ce262aecbfb7a0a2e7c20077b1ed09338aae3959",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-d-1.webp",
+      "export_sha256": "2647c127a0d635c5c464a51a7608154758d1748c5a4ae77f3634563b64bd56b3",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608345935-d-2.jpg",
+      "source_sha256": "f8ad354f8053679c6ad9ba39278eca33c9aa0bd1c1721035b902f6ba15581d73",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-d-2.webp",
+      "export_sha256": "bbe4788ecea733b870489a50205fdd9612976e8396229c91e1b7516b29e0b9cc",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608359692-e-1.jpg",
+      "source_sha256": "7bb854a0875cad16b9f6549f762148bd77eb7dc432e87e1663f0c09504139fe7",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-e-1.webp",
+      "export_sha256": "e2e942498364f7488328b390a669d58a016e764843f7ad22e718c09f7278e90c",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608360519-e-2.jpg",
+      "source_sha256": "786d14134c6b7ed0c7d45337f166591121fb1cf1201a8e46b0bbc7494b610afd",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-e-2.webp",
+      "export_sha256": "c9eda36c094e8589ad18673461ef587516298dfcd41fc71cc75a2ee3755e2f59",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608361308-e-3.jpg",
+      "source_sha256": "9eb934ddb832808b5c156de6c1a4e77c94cb30d9ec82943629ff3ebbc12e1dc6",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-e-3.webp",
+      "export_sha256": "ba2199280c092a46b4b100b4981c8ea17d2de7c459c1a3b65e15bf8a9559851d",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608362103-e-4.jpg",
+      "source_sha256": "980b9cf90e77b186b8f9c838fdb3b6115c181a20a7f700edfa2ca98080bfc633",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-e-4.webp",
+      "export_sha256": "7ccded5c7abe4522d7a6bb37e018f09cc934500e0f4fa6d58c66150479173755",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608412469-f-1.jpg",
+      "source_sha256": "f44a593d8235384a4619eaf933e9d17c3c05e8bc3d60f73864105bf73eda7242",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-1.webp",
+      "export_sha256": "e38ab1bc22d97efefac6aa1f510cd00607ed11a78a3e245687d8f31886c79599",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608413028-f-2.jpg",
+      "source_sha256": "5b3859182b0539e715c4cf04249b8ad42288c31bbe6a90edd440c4bf7ba68bfa",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-2.webp",
+      "export_sha256": "b4e113d9aeca61cd08f3676930e026400bcaa67dea828adad167dfa4df09641b",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608413591-f-3.jpg",
+      "source_sha256": "660d754f15d5fe390ba279c92ff4f811c6a490d22b6aba9aa868a111528c8619",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-3.webp",
+      "export_sha256": "61d77dd1d713e22525afee0cfc61d3b10d4d0b4528240446202061522d41863f",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608414210-f-4.jpg",
+      "source_sha256": "eb6a8cc26905535ea022409db77496e1d23c1d3a6cc20326626d12e2dc1a910f",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-4.webp",
+      "export_sha256": "98513370c2abcde63f72e2b25c3026f327d5d902c7b95de646d85f8020b403b1",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608414762-f-5.jpg",
+      "source_sha256": "40674da42742aa0c02bbdf57ae6cabccc6628005b3e4a51fbb8f700c9874e9b9",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-5.webp",
+      "export_sha256": "957052b6c7fb36f8b07bee6b7ab0aaa7abe47c4c50772ef775e401988c2e3cca",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608415344-f-6.jpg",
+      "source_sha256": "8c8e2cc2b2216965731e3c1bbb7ecc70005ef85c8a98b6f2fdf04f217749f536",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-6.webp",
+      "export_sha256": "cd8ba0411345474a3e245946b86e6860b01a19921f880f61ede3b17b041d7eb9",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608415970-f-7.jpg",
+      "source_sha256": "ee6e94d8df91f1ed3dc457a058707da37b2506e4ab642a620e268df9bc82e65a",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-7.webp",
+      "export_sha256": "e089a2eed27f01617479cc8c1b4588967595f9b58e8d9593c2a97d9c355231fb",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608416543-f-8.jpg",
+      "source_sha256": "e34a14b659b0082f477705c5893bc01e3f8db722196ba10cd3488366ff91fa52",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-f-8.webp",
+      "export_sha256": "77295d019e5e71e4460f433886f7b8fc2cb2573dc2dbafbedb18f4ac13d48f0e",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608433448-g-0.jpg",
+      "source_sha256": "54c63c9c15d74858338bc3cca88017f44ab476c3c489f8c5da48e743e22c19ef",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-g-0.webp",
+      "export_sha256": "2c7ef68e0cefc93d0aacaf9b8576524bc680e12770268a30e7bbab4e34fff076",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608435064-g-1.jpg",
+      "source_sha256": "87c320bbb616999e0d37e9d99d648b713422ff06679595afc8ae028695252028",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-g-1.webp",
+      "export_sha256": "c2045ca01f77ca455af57034b26bd7352c1f3db68325a9877cc47b67150b3222",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608435934-g-2.jpg",
+      "source_sha256": "8dbab333620063207c2a1ff64502fc5b8b45e2e63984f3c49b6f05ecb634a4bf",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-g-2.webp",
+      "export_sha256": "f4842f5d2a1e3eabe05d261ea1ab0c19425f7a2f05d1d7a2dc2989ad577abb7d",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608437056-g-3.jpg",
+      "source_sha256": "3af2cde75703948a27e136bd3ac70ebce3f570df768b2c4a6c195e59e2d0abee",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-g-3.webp",
+      "export_sha256": "624bce4106245e70283715345eb94d03bbdd8650685a53582db4903aabbbea91",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "tetris/eval/1797608470724-h-mobile.jpg",
+      "source_sha256": "789cabfa7ffb0873cd2b17744b0b45f84f796d0890dee864062459f861336478",
+      "source_dimensions": [
+        390,
+        844
+      ],
+      "export": "evidence/eval-h-mobile.jpg",
+      "export_sha256": "789cabfa7ffb0873cd2b17744b0b45f84f796d0890dee864062459f861336478",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "tetris/eval/1797608471946-h-mobile2.jpg",
+      "source_sha256": "8d2371063e392000de459bacbc05c5e963f1b6f84b8a4828dbb183c81c55bc84",
+      "source_dimensions": [
+        390,
+        844
+      ],
+      "export": "evidence/eval-h-mobile2.jpg",
+      "export_sha256": "8d2371063e392000de459bacbc05c5e963f1b6f84b8a4828dbb183c81c55bc84",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "tetris//monthly-price.jpg",
+      "source_sha256": "2ee8f90d677e417a4ffd15dd58f5a8eae4c5a611bed022bff1b7d20c2ab0c524",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/monthly-price.webp",
+      "export_sha256": "f54a581df95a43318e304fa9b2af222938f02a4cfef79f67a7197f885c2d58bb",
+      "crop_xyxy": [
+        240,
+        0,
+        880,
+        560
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    }
+  ],
+  "original_stream_sha256": {
+    "creation": "ed5c1b4c87522beff27ad6b4b0a04d344db2216d6d22b6339944ab7338972f8e",
+    "evaluation": "0e06e27ac494986320e5cb2b73e212aebd6fa9a2821890ccee4089ceb6abd2bb"
+  },
+  "changes": "Event IDs and sequence numbers assigned at export; events ordered by time. The usage list image is omitted because it shows unrelated projects and the account balance. Creation images before delivery keep only the conversation panel.",
+  "limits": "Hashes link exports to local originals; they do not authenticate them."
+}

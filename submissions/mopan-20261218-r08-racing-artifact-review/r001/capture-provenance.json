@@ -1,0 +1,696 @@
+{
+  "schema": "capture-derivatives/1",
+  "capture_files": [
+    {
+      "source": "racing/evidence/1797607017960-prompt_prepared.jpg",
+      "source_sha256": "70836ece65cdbfa9d9f2ea66a7e1a30d4211186292c8eacd6515788d9f0c49b6",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/creation-prompt_prepared.webp",
+      "export_sha256": "9c9f33398ca76ed581b9cd8068476c4be9f675d583c50efd330f08ea537920ec",
+      "crop_xyxy": [
+        350,
+        380,
+        1100,
+        655
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607050571-generating.jpg",
+      "source_sha256": "916f9243eda441e4dd1354d50b246fa1dbc310d503586bb72695e3efa4839656",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-generating.webp",
+      "export_sha256": "cfef9c9eb8ba69e98c228ede2b85d1564350380996cf51dfc1847e85e0dace4a",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607296653-monitor.jpg",
+      "source_sha256": "fec151bae5312558f3c6b79a185af5e538453135440ccc44e01419396a81ecd9",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor.webp",
+      "export_sha256": "6d987194d88d7c427b682cd1e5e769704a26710e7aff6c1f3d89c2cf5684d315",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607342696-monitor.jpg",
+      "source_sha256": "0c1cf4370e9463c45ec1cfc4e3b0bfdba338da3651bdd6528fa3711297d4db86",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-2.webp",
+      "export_sha256": "7b3e183aa3202963ffc40c5fc2e6b1fc7c081900df682cb076bc03a47487b0f4",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607342696-monitor.jpg",
+      "source_sha256": "0c1cf4370e9463c45ec1cfc4e3b0bfdba338da3651bdd6528fa3711297d4db86",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-3.webp",
+      "export_sha256": "7b3e183aa3202963ffc40c5fc2e6b1fc7c081900df682cb076bc03a47487b0f4",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607402144-monitor.jpg",
+      "source_sha256": "77274e3c993c2165fc3d1f9b8136c400480b6e4c5b0ddb3a320cf9221613dae1",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-4.webp",
+      "export_sha256": "01764bb3400b711735f785d75a4c06706273d19f333a424c7f26d4912053eb0e",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607445864-monitor.jpg",
+      "source_sha256": "78cf2b7e231af02f7b9b2d5b7ae05b22a885e0a0257382ec2fa0f055f0364bd7",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-5.webp",
+      "export_sha256": "b794f4b736067ab0c5dd92f5c91f0e12f63b9b6ab12f0e288c9a1f3b6fd885cd",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607481993-monitor.jpg",
+      "source_sha256": "a8b68d31483bec7f28f2b8e13e1f786764e3d3f54dea4686c9fe30cfe3d20b66",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-6.webp",
+      "export_sha256": "d61b2bb2a45c6ec750801ab61ce52a6612efcd4d13e32164ee6a705afa7089b8",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607515655-monitor.jpg",
+      "source_sha256": "6c85da56066045dc4fb1a8e3822f64ff1bb9f275a0eb722e5e06f2b186d1179e",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-7.webp",
+      "export_sha256": "8ddd82e9559a3e924d12899be0de21c3bc5bc536c2830dd944616d6161b03ce6",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607549524-monitor.jpg",
+      "source_sha256": "d6510eb0205f5b665abc7aff46ad923b15b465fdb4f84c6e7218910635ae0b11",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-8.webp",
+      "export_sha256": "52c39e236882512248e43f1dd8ffe0aa5f5173d491cd7e502f09857c4850e8c7",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607580304-monitor.jpg",
+      "source_sha256": "072250cc374e37a56e6c0da2914575e472f1a70fc9e68a629dfe0672ffa92a6d",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-9.webp",
+      "export_sha256": "85d42847461dcd13725ef0d11ce7378978dda668e46b33463dcb36beb6117867",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607608994-monitor.jpg",
+      "source_sha256": "7ae920a34f8cb42f27a433daf6fd3bbb2d8e228c884a75076115ea1a630ccdb2",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-10.webp",
+      "export_sha256": "c57a524c7d6740868f42c5380a8550249870444b6338e0b52958c8493c694aeb",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607637662-monitor.jpg",
+      "source_sha256": "79dceecc67c0e74fbd19f1ad58e9f7403950aa81802c2c72e3d896ccbdff918d",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-11.webp",
+      "export_sha256": "63e4996f3123775830ecc0fc8d6f80f6a16c52082fefe8bcf2918ad787e7b56e",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607637662-monitor.jpg",
+      "source_sha256": "79dceecc67c0e74fbd19f1ad58e9f7403950aa81802c2c72e3d896ccbdff918d",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-monitor-12.webp",
+      "export_sha256": "63e4996f3123775830ecc0fc8d6f80f6a16c52082fefe8bcf2918ad787e7b56e",
+      "crop_xyxy": [
+        0,
+        0,
+        148,
+        331
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/evidence/1797607667120-ready.jpg",
+      "source_sha256": "513276cbfb9ca4ba2ee6d7564b5de6cee57b37c57861da251aeb9432666e5eb6",
+      "source_dimensions": [
+        486,
+        331
+      ],
+      "export": "evidence/creation-ready.jpg",
+      "export_sha256": "513276cbfb9ca4ba2ee6d7564b5de6cee57b37c57861da251aeb9432666e5eb6",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/evidence/1797607675707-ready_detail.png",
+      "source_sha256": "829bda613840eff32935baaefb773cd45b28675395a2d60d95719a94087acc50",
+      "source_dimensions": [
+        708,
+        408
+      ],
+      "export": "evidence/creation-ready_detail.png",
+      "export_sha256": "829bda613840eff32935baaefb773cd45b28675395a2d60d95719a94087acc50",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/evidence/1797608565040-usage-detail.jpg",
+      "source_sha256": "35e409df9ac6d234636e44b3584a8952136ad0e69f505995c58ccdf55e7e7f7a",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/usage.webp",
+      "export_sha256": "3e0cf581beeca6ba591bdd1624426da7c69a4f1cbefeb0604c0d0c72997e58b5",
+      "crop_xyxy": [
+        576,
+        0,
+        1216,
+        828
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/eval/1797608191803-s0-load.jpg",
+      "source_sha256": "de1c029764c89197f415c5588b2e9c0e522b806c3dd22e06fd7d9a851313ab7b",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-s0-load.webp",
+      "export_sha256": "ea6b9b24eacc42766f5febe662ec99d233cdde1f8bf21402811a400049ad5207",
+      "crop_xyxy": [
+        0,
+        0,
+        960,
+        800
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    },
+    {
+      "source": "racing/eval/1797608193381-s0-wide.jpg",
+      "source_sha256": "c7e84bca9c6ab2d538a43a41b0a3c6ef5918b194d4bec17deb68a8274bacd8b7",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-s0-wide.jpg",
+      "export_sha256": "c7e84bca9c6ab2d538a43a41b0a3c6ef5918b194d4bec17deb68a8274bacd8b7",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608348032-a-1500.jpg",
+      "source_sha256": "e465bfb63507c56aa48b9134327e3fb2389d447727c951fae2223f9661019d15",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-1500.jpg",
+      "export_sha256": "e465bfb63507c56aa48b9134327e3fb2389d447727c951fae2223f9661019d15",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608349602-a-3000.jpg",
+      "source_sha256": "3d23e6c969cfeae3d36f54aa26dcb3d14567cb20aa13d90a541077596d416a8f",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-3000.jpg",
+      "export_sha256": "3d23e6c969cfeae3d36f54aa26dcb3d14567cb20aa13d90a541077596d416a8f",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608350375-a-brake.jpg",
+      "source_sha256": "ce18d6b6e61926eda92c436d2dbeb94e71bda123f1c9410b0dc50ff8ae7d4027",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-brake.jpg",
+      "export_sha256": "ce18d6b6e61926eda92c436d2dbeb94e71bda123f1c9410b0dc50ff8ae7d4027",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608350460-a-brake2.jpg",
+      "source_sha256": "131d703c3c1744fb523e65ac708f3355de9fa4c34809e703b14285a450114441",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-brake2.jpg",
+      "export_sha256": "131d703c3c1744fb523e65ac708f3355de9fa4c34809e703b14285a450114441",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608351704-a-reset.jpg",
+      "source_sha256": "23ffc20042a94aa0676e5dc44453b681d3744dfa4c20406bf9313a2bed695f19",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-a-reset.jpg",
+      "export_sha256": "23ffc20042a94aa0676e5dc44453b681d3744dfa4c20406bf9313a2bed695f19",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608390850-l-1.jpg",
+      "source_sha256": "cc3a358e26ee446a3c0e865696c1b5df0b4f6a1e0c3ec90e204eb40bc11bde31",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-l-1.jpg",
+      "export_sha256": "cc3a358e26ee446a3c0e865696c1b5df0b4f6a1e0c3ec90e204eb40bc11bde31",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608394944-l-2.jpg",
+      "source_sha256": "e6e8e99ecb02d13a878c0785c9d40eb0436843de6e02c9684c3c5df82a455951",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-l-2.jpg",
+      "export_sha256": "e6e8e99ecb02d13a878c0785c9d40eb0436843de6e02c9684c3c5df82a455951",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608399015-l-3.jpg",
+      "source_sha256": "ba47f90d74ddd67430ccc8227cd5f0dd4837387e2da8a40a4ade30f6ea4a8876",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-l-3.jpg",
+      "export_sha256": "ba47f90d74ddd67430ccc8227cd5f0dd4837387e2da8a40a4ade30f6ea4a8876",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608403205-l-4.jpg",
+      "source_sha256": "07aefda9ca6d0fa43c42dff493396183146a43cc0c632e19bf5e6c68130bf8fa",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-l-4.jpg",
+      "export_sha256": "07aefda9ca6d0fa43c42dff493396183146a43cc0c632e19bf5e6c68130bf8fa",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608407295-l-5.jpg",
+      "source_sha256": "1125b22a875beada1e0f4f81a504e7325564c8d01c2506ab1c5c8e80745c633f",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-l-5.jpg",
+      "export_sha256": "1125b22a875beada1e0f4f81a504e7325564c8d01c2506ab1c5c8e80745c633f",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608411438-l-6.jpg",
+      "source_sha256": "10eb476a2469a80d4bfb0aaa4764a3cccb1c554a74fe4b65aaee003737f9e3c8",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-l-6.jpg",
+      "export_sha256": "10eb476a2469a80d4bfb0aaa4764a3cccb1c554a74fe4b65aaee003737f9e3c8",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608425047-m-1.jpg",
+      "source_sha256": "eebd53752455afce0b0fb6ca8a65b768d29ba984b6d6ae2648e3cb5121b0a088",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-m-1.jpg",
+      "export_sha256": "eebd53752455afce0b0fb6ca8a65b768d29ba984b6d6ae2648e3cb5121b0a088",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608429207-m-2.jpg",
+      "source_sha256": "aae94785a047035d880302680800d0a344199853f928231ad2a953284e26597f",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-m-2.jpg",
+      "export_sha256": "aae94785a047035d880302680800d0a344199853f928231ad2a953284e26597f",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608430780-m-3.jpg",
+      "source_sha256": "4c818d58d8ad8a0b784923b763d18f042ea950ac4e3a23d8ab7e4655da8a9e7d",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-m-3.jpg",
+      "export_sha256": "4c818d58d8ad8a0b784923b763d18f042ea950ac4e3a23d8ab7e4655da8a9e7d",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608432352-m-4.jpg",
+      "source_sha256": "eec4cc7b1a5af1d5df3d14b64cef92a5fbfd800de925b76d74c9f752c0c09174",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-m-4.jpg",
+      "export_sha256": "eec4cc7b1a5af1d5df3d14b64cef92a5fbfd800de925b76d74c9f752c0c09174",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608433362-m-restart.jpg",
+      "source_sha256": "e513a350e14dc0895a4596792e9ac41cc84c36918472e4c36a189cbf35ef216b",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-m-restart.jpg",
+      "export_sha256": "e513a350e14dc0895a4596792e9ac41cc84c36918472e4c36a189cbf35ef216b",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608451819-n-rev.jpg",
+      "source_sha256": "7da485d99c322d30f04da8752d35e2545514dc4cbfbe41ef434245c0b84a7110",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-n-rev.jpg",
+      "export_sha256": "7da485d99c322d30f04da8752d35e2545514dc4cbfbe41ef434245c0b84a7110",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608453387-n-rev2.jpg",
+      "source_sha256": "20a4f1e54407285059047914332fd89f5889d1986cec1d41755fd8efa1f71092",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-n-rev2.jpg",
+      "export_sha256": "20a4f1e54407285059047914332fd89f5889d1986cec1d41755fd8efa1f71092",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608455682-n-recross.jpg",
+      "source_sha256": "79199b65fd092884a4de0cd5cd748e0b3fdd58177543ca66721f2e70275e4498",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-n-recross.jpg",
+      "export_sha256": "79199b65fd092884a4de0cd5cd748e0b3fdd58177543ca66721f2e70275e4498",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608456689-n-left.jpg",
+      "source_sha256": "e969fbf7daa321dd1aa0853bc9dd5b9b6ffa68a45db0ca58b6efa0e3478fd3b0",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-n-left.jpg",
+      "export_sha256": "e969fbf7daa321dd1aa0853bc9dd5b9b6ffa68a45db0ca58b6efa0e3478fd3b0",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608459294-n-ramL.jpg",
+      "source_sha256": "091b095373d861abdf3aeab9157c6e4a2ae495be6d0e0bf9db94327ac5d26245",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-n-ramL.jpg",
+      "export_sha256": "091b095373d861abdf3aeab9157c6e4a2ae495be6d0e0bf9db94327ac5d26245",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608460304-n-right.jpg",
+      "source_sha256": "29f3fe64dc23169df7e1e8dd990e5618dc7a71999770c3c60737a00fcaf74bea",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-n-right.jpg",
+      "export_sha256": "29f3fe64dc23169df7e1e8dd990e5618dc7a71999770c3c60737a00fcaf74bea",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608463358-n-ramR.jpg",
+      "source_sha256": "96fa6a1428f2cff1626ef410cf4fbf0116756493f01d857e617c9caf554230c8",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-n-ramR.jpg",
+      "export_sha256": "96fa6a1428f2cff1626ef410cf4fbf0116756493f01d857e617c9caf554230c8",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608464526-n-midreset.jpg",
+      "source_sha256": "81109cb36c59b4945c43dbcbfd02412141b3ba48ead57e952a863188b31a00c5",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-n-midreset.jpg",
+      "export_sha256": "81109cb36c59b4945c43dbcbfd02412141b3ba48ead57e952a863188b31a00c5",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608465835-n-mobile.jpg",
+      "source_sha256": "15078d1852df8815dd7e2e270264348b0718ccd827c0625a27efd273f7ee1577",
+      "source_dimensions": [
+        390,
+        844
+      ],
+      "export": "evidence/eval-n-mobile.jpg",
+      "export_sha256": "15078d1852df8815dd7e2e270264348b0718ccd827c0625a27efd273f7ee1577",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608469408-n-mobile2.jpg",
+      "source_sha256": "4203d8cff71d58911cc19d090cf1abefb04201916cda1d83ce67d85d91c63ea4",
+      "source_dimensions": [
+        390,
+        844
+      ],
+      "export": "evidence/eval-n-mobile2.jpg",
+      "export_sha256": "4203d8cff71d58911cc19d090cf1abefb04201916cda1d83ce67d85d91c63ea4",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608496144-u-1.jpg",
+      "source_sha256": "eb1d2470eeb2564708ab951aac799167e8b54abc838fd7f211a83bf1d31b2aad",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-u-1.jpg",
+      "export_sha256": "eb1d2470eeb2564708ab951aac799167e8b54abc838fd7f211a83bf1d31b2aad",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608501931-u-2.jpg",
+      "source_sha256": "f1fa6a0de3bc3e7735bdafb94c1b499cfec69d21a7c9144a7376622bca430660",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-u-2.jpg",
+      "export_sha256": "f1fa6a0de3bc3e7735bdafb94c1b499cfec69d21a7c9144a7376622bca430660",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608503778-u-3.jpg",
+      "source_sha256": "9fb7749dfb902a3c8c23c0a6704b0f5a19126e16e61b812761bf1cbf423dad8d",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-u-3.jpg",
+      "export_sha256": "9fb7749dfb902a3c8c23c0a6704b0f5a19126e16e61b812761bf1cbf423dad8d",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing/eval/1797608505319-u-4.jpg",
+      "source_sha256": "bb2b615a05806b3ba7e68fb540854370bd20c3a328edcc3e0716eb68002704b1",
+      "source_dimensions": [
+        1280,
+        800
+      ],
+      "export": "evidence/eval-u-4.jpg",
+      "export_sha256": "bb2b615a05806b3ba7e68fb540854370bd20c3a328edcc3e0716eb68002704b1",
+      "crop_xyxy": null,
+      "transformation": "Original bytes, unmodified."
+    },
+    {
+      "source": "racing//monthly-price.jpg",
+      "source_sha256": "2ee8f90d677e417a4ffd15dd58f5a8eae4c5a611bed022bff1b7d20c2ab0c524",
+      "source_dimensions": [
+        1216,
+        828
+      ],
+      "export": "evidence/monthly-price.webp",
+      "export_sha256": "f54a581df95a43318e304fa9b2af222938f02a4cfef79f67a7197f885c2d58bb",
+      "crop_xyxy": [
+        240,
+        0,
+        880,
+        560
+      ],
+      "transformation": "Deterministic crop, no resizing or masking; re-encoded as WebP quality 92."
+    }
+  ],
+  "original_stream_sha256": {
+    "creation": "20ecc1c7f104914aff28a13913c30c00b8b6461abb17c507b6854a6b462950a6",
+    "evaluation": "be073a3d5766b55b431eb90dc7b5043fe23e46cd5b5296702c782e39b94c638d"
+  },
+  "changes": "Event IDs and sequence numbers assigned at export; events ordered by time. The usage list image is omitted because it shows unrelated projects and the account balance. Creation images before delivery keep only the conversation panel.",
+  "limits": "Hashes link exports to local originals; they do not authenticate them."
+}
