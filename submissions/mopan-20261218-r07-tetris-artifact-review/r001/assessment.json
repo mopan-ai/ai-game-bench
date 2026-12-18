@@ -1,0 +1,191 @@
+{
+  "schema_version": "artifact-review-assessment/1",
+  "assessed_at": "2026-12-18T15:10:55.280Z",
+  "mechanics": {
+    "opens": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Board, hold, next queue, score and controls render and the game starts.",
+      "evidence_events": [
+        "tetris-evaluation-114-u1-s"
+      ],
+      "blocked_by": null
+    },
+    "gravity_next": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "A piece falls without input, locks, and the next queue advances.",
+      "evidence_events": [
+        "tetris-evaluation-114-u1-s",
+        "tetris-evaluation-211-x1-soft",
+        "tetris-evaluation-213-x1-locked"
+      ],
+      "blocked_by": null
+    },
+    "move_bounds": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Single taps move one column; held Left and Right stop at each wall.",
+      "evidence_events": [
+        "tetris-evaluation-121-u1-L3",
+        "tetris-evaluation-124-u1-R1",
+        "tetris-evaluation-200-x1-rwall",
+        "tetris-evaluation-204-x1-lwall"
+      ],
+      "blocked_by": null
+    },
+    "rotate": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Up and Z rotate the piece.",
+      "evidence_events": [
+        "tetris-evaluation-127-u1-rot",
+        "tetris-evaluation-207-x1-z"
+      ],
+      "blocked_by": null
+    },
+    "stack": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Pieces rest on the floor and on each other.",
+      "evidence_events": [
+        "tetris-evaluation-159-w1-O",
+        "tetris-evaluation-166-w1-T",
+        "tetris-evaluation-171-w1-J",
+        "tetris-evaluation-279-y1-d2"
+      ],
+      "blocked_by": null
+    },
+    "line_clear": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "O, J, T and Z complete the bottom row; it disappears, cells above fall, and Lines goes 0 to 1.",
+      "evidence_events": [
+        "tetris-evaluation-187-w1-Zaligned",
+        "tetris-evaluation-190-w1-clearing",
+        "tetris-evaluation-192-w1-cleared"
+      ],
+      "blocked_by": null
+    },
+    "line_clear_score": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Score goes 110 to 246: the displayed +100 line award plus 36 for an 18-row hard drop.",
+      "evidence_events": [
+        "tetris-evaluation-187-w1-Zaligned",
+        "tetris-evaluation-190-w1-clearing"
+      ],
+      "blocked_by": null
+    },
+    "top_out": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Stacking to the top shows an explicit game-over panel with final score 232.",
+      "evidence_events": [
+        "tetris-evaluation-279-y1-d2",
+        "tetris-evaluation-282-y1-d3"
+      ],
+      "blocked_by": null
+    },
+    "restart_reset": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Space on the game-over panel starts a fresh board with score and lines at 0; best score is kept.",
+      "evidence_events": [
+        "tetris-evaluation-282-y1-d3",
+        "tetris-evaluation-285-y1-d4"
+      ],
+      "blocked_by": null
+    }
+  },
+  "experience": {
+    "guidance": {
+      "rating": 5,
+      "status": "observed",
+      "reason": "A complete key list is always visible, but after clicking Start the keyboard does not respond until the game is clicked again.",
+      "evidence_events": [
+        "tetris-evaluation-136-v1-focus",
+        "tetris-evaluation-141-v1-focus2"
+      ],
+      "blocked_by": null
+    },
+    "readability": {
+      "rating": 5,
+      "status": "observed",
+      "reason": "Desktop is distinct. At 390x844 the whole landscape dashboard shrinks to a small strip with hard-to-read labels.",
+      "evidence_events": [
+        "tetris-evaluation-166-w1-T",
+        "tetris-evaluation-255-x1-mobile"
+      ],
+      "blocked_by": null
+    },
+    "feedback": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "Ghost piece, clear effect with award text, pause and game-over panels respond clearly. Audio not assessed.",
+      "evidence_events": [
+        "tetris-evaluation-190-w1-clearing",
+        "tetris-evaluation-144-v1-p",
+        "tetris-evaluation-282-y1-d3"
+      ],
+      "blocked_by": null
+    },
+    "presentation": {
+      "rating": 6,
+      "status": "observed",
+      "reason": "Coherent neon desktop layout; narrow layout is only scaled down.",
+      "evidence_events": [
+        "tetris-evaluation-166-w1-T",
+        "tetris-evaluation-255-x1-mobile"
+      ],
+      "blocked_by": null
+    },
+    "visual_stability": {
+      "rating": null,
+      "status": "unobserved",
+      "reason": "Not graded, to keep the same evidence basis as earlier rounds. Session video was recorded locally but mostly at reduced headless frame rates and was not reviewed.",
+      "evidence_events": [],
+      "blocked_by": null
+    }
+  },
+  "time": {
+    "seconds": 843.552,
+    "started_at": "2026-12-18T14:45:54.108Z",
+    "finished_at": "2026-12-18T14:59:57.660Z",
+    "start_before_event": "tetris-creation-001-setup",
+    "start_after_event": "tetris-creation-003-monitor-133",
+    "finish_event": "tetris-creation-043-monitor-173",
+    "reason": "Logged immediately before the send action to the first observed Ready state. Last active sample was about 6.8 seconds earlier. Platform-reported working time 13:49 is separate."
+  },
+  "computed": {
+    "id": "mopan-20261218-r07-tetris-artifact-review",
+    "platform": "mopan",
+    "game": "tetris",
+    "outcome": "delivered",
+    "points": 84.65861818181818,
+    "upper": 88.65861818181818,
+    "eligible_score": null,
+    "assessed_weight": 96.0,
+    "dimensions": {
+      "mechanics": {
+        "points": 50.0,
+        "upper": 50.0,
+        "assessed_weight": 50.0,
+        "max": 50
+      },
+      "experience": {
+        "points": 9.6,
+        "upper": 13.6,
+        "assessed_weight": 16.0,
+        "max": 20
+      },
+      "time": {
+        "points": 25.05861818181818,
+        "upper": 25.05861818181818,
+        "assessed_weight": 30,
+        "max": 30,
+        "observed_seconds": 843.552
+      }
+    }
+  }
+}
