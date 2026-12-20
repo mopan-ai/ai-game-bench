@@ -1,0 +1,195 @@
+{
+  "schema_version": "artifact-review-assessment/1",
+  "assessed_at": "2026-12-18T15:10:55.933Z",
+  "mechanics": {
+    "ready": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Title screen shows the 3D track, car, key instructions and start button; starting leads to a 3-2-1 countdown.",
+      "evidence_events": [
+        "racing-evaluation-029-r2-count",
+        "racing-evaluation-031-r2-go"
+      ],
+      "blocked_by": null
+    },
+    "acceleration": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Holding W raises the speed readout from 0 to 65 km/h with visible forward travel.",
+      "evidence_events": [
+        "racing-evaluation-031-r2-go",
+        "racing-evaluation-034-r2-acc1200"
+      ],
+      "blocked_by": null
+    },
+    "braking": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "After acceleration, holding S reduces 51 to 18 km/h. Durations differ between samples; no deceleration-rate claim.",
+      "evidence_events": [
+        "racing-evaluation-036-r2-acc2500",
+        "racing-evaluation-041-r2-brake"
+      ],
+      "blocked_by": null
+    },
+    "steering": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Arrow Left and Right turn the car to the corresponding side; a lap with bends was completed.",
+      "evidence_events": [
+        "racing-evaluation-132-r9-arrowsL",
+        "racing-evaluation-138-r9-arrowsR",
+        "racing-evaluation-115-r8-1"
+      ],
+      "blocked_by": null
+    },
+    "follow-camera": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Third-person view stays behind the car across changing track headings. Camera briefly enters the checkpoint sign when passing a gate.",
+      "evidence_events": [
+        "racing-evaluation-050-r3-1",
+        "racing-evaluation-052-r3-2",
+        "racing-evaluation-054-r3-3",
+        "racing-evaluation-109-r7-1"
+      ],
+      "blocked_by": null
+    },
+    "track-bounds": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Sustained pushes into the outer barrier stay contained and lose speed; normal laps also contacted barriers without escape.",
+      "evidence_events": [
+        "racing-evaluation-089-r5-ram",
+        "racing-evaluation-094-r5-ramright",
+        "racing-evaluation-056-r3-4"
+      ],
+      "blocked_by": null
+    },
+    "ordered-checkpoints": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "Reversing over and recrossing the start/finish line at 0/3 kept the target at checkpoint 1 and did not finish. A normal lap advanced 1, 2, 3 then finish.",
+      "evidence_events": [
+        "racing-evaluation-084-r5-recross",
+        "racing-evaluation-052-r3-2",
+        "racing-evaluation-056-r3-4",
+        "racing-evaluation-115-r8-1"
+      ],
+      "blocked_by": null
+    },
+    "lap-finish": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "After 3/3 the correct-direction finish shows 00:46.513, unchanged in later samples. An earlier lap recorded 00:30.481.",
+      "evidence_events": [
+        "racing-evaluation-115-r8-1",
+        "racing-evaluation-117-r8-2",
+        "racing-evaluation-119-r8-3",
+        "racing-evaluation-121-r8-4"
+      ],
+      "blocked_by": null
+    },
+    "restart": {
+      "rating": 10,
+      "status": "observed",
+      "reason": "R mid-race and after finishing restores the start position, zero timer and checkpoint 1.",
+      "evidence_events": [
+        "racing-evaluation-071-r5-restart",
+        "racing-evaluation-124-r9-restart"
+      ],
+      "blocked_by": null
+    }
+  },
+  "experience": {
+    "guidance": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "Persistent key hints, next-target panel and wrong-way warning match tested actions.",
+      "evidence_events": [
+        "racing-evaluation-031-r2-go",
+        "racing-evaluation-043-r2-after"
+      ],
+      "blocked_by": null
+    },
+    "readability": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "HUD, barriers and checkpoints are distinct; 390x844 reflows without clipping.",
+      "evidence_events": [
+        "racing-evaluation-115-r8-1",
+        "racing-evaluation-141-r9-mobile"
+      ],
+      "blocked_by": null
+    },
+    "feedback": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "Speed readout, checkpoint notices, wrong-way warning and finish panel respond clearly. Audio not assessed.",
+      "evidence_events": [
+        "racing-evaluation-052-r3-2",
+        "racing-evaluation-043-r2-after",
+        "racing-evaluation-117-r8-2"
+      ],
+      "blocked_by": null
+    },
+    "presentation": {
+      "rating": 8,
+      "status": "observed",
+      "reason": "Coherent low-poly scene and HUD in both layouts; the camera briefly enters a checkpoint sign.",
+      "evidence_events": [
+        "racing-evaluation-062-r4-3",
+        "racing-evaluation-109-r7-1",
+        "racing-evaluation-144-r9-mobile2"
+      ],
+      "blocked_by": null
+    },
+    "visual_stability": {
+      "rating": null,
+      "status": "unobserved",
+      "reason": "Not graded, to keep the same evidence basis as earlier rounds. Session video was recorded locally but mostly at reduced headless frame rates and was not reviewed.",
+      "evidence_events": [],
+      "blocked_by": null
+    }
+  },
+  "time": {
+    "seconds": 1723.692,
+    "started_at": "2026-12-18T12:36:32.508Z",
+    "finished_at": "2026-12-18T13:05:16.200Z",
+    "start_before_event": "racing-creation-003-setup_misclick",
+    "start_after_event": "racing-creation-005-accepted",
+    "finish_event": "racing-creation-076-monitor-127",
+    "reason": "Logged immediately before the send action to the first observed Ready state. Last active sample was about 12.3 seconds earlier. Platform-reported working time 28:28 is separate."
+  },
+  "computed": {
+    "id": "mopan-20261218-r07-racing-artifact-review",
+    "platform": "mopan",
+    "game": "racing",
+    "outcome": "delivered",
+    "points": 79.85734545454545,
+    "upper": 83.85734545454545,
+    "eligible_score": null,
+    "assessed_weight": 96.0,
+    "dimensions": {
+      "mechanics": {
+        "points": 50.0,
+        "upper": 50.0,
+        "assessed_weight": 50.0,
+        "max": 50
+      },
+      "experience": {
+        "points": 12.8,
+        "upper": 16.8,
+        "assessed_weight": 16.0,
+        "max": 20
+      },
+      "time": {
+        "points": 17.057345454545455,
+        "upper": 17.057345454545455,
+        "assessed_weight": 30,
+        "max": 30,
+        "observed_seconds": 1723.692
+      }
+    }
+  }
+}

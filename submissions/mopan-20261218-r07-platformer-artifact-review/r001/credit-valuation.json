@@ -1,0 +1,20 @@
+{
+  "credits": 4118,
+  "credit_value_usd": 2.056941,
+  "usd_per_credit": 0.0004995,
+  "basis": "Hero monthly renewal price USD9.99/20000 credits. Project total includes billed media. Credit valuation, not cash paid or supplier cost.",
+  "displayed_breakdown_credits": {
+    "coding_agent": 347,
+    "images": 309,
+    "music": 40,
+    "sound_effects": 13,
+    "sprites": 3409
+  },
+  "breakdown_sum_delta": 0,
+  "precision_note": "UI integer display; total consumed is used rather than summing rounded lines.",
+  "tokens": null,
+  "tokens_reason": "Not exposed in Usage",
+  "usage_evidence": "evidence/usage.webp",
+  "price_evidence": "evidence/monthly-price.webp",
+  "promotion_note": "The page also showed a 25% first-month discount, which is not used."
+}
