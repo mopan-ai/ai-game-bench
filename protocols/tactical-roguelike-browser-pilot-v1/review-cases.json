@@ -1,0 +1,76 @@
+{
+  "kind": "hypothetical_review_cases_not_run_evidence",
+  "description": "Authored examples for reviewer discussion; no games were generated, played or judged automatically.",
+  "cases": [
+    {
+      "id": "valid-turn-cycle",
+      "criterion_id": "enemy-turn",
+      "observation": "After the player moves one open floor cell east, the goblin moves one cell closer and then stops while the player stays idle for 3 seconds.",
+      "expected": {
+        "status": "passed",
+        "score": 10,
+        "reason": "Enemy acts in direct response to a completed player turn and waits during idle time."
+      }
+    },
+    {
+      "id": "realtime-enemy-drift",
+      "criterion_id": "enemy-turn",
+      "observation": "Enemies keep chasing and attacking the player continuously while no keys are pressed.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Real-time autonomous movement violates the turn-based contract."
+      }
+    },
+    {
+      "id": "wall-bump-wastes-turn",
+      "criterion_id": "turn-counter",
+      "observation": "Pressing left into a wall leaves the player in place but increments the turn counter from 4 to 5 and lets enemies move.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Blocked wall bumps must not consume a turn or increment the turn counter."
+      }
+    },
+    {
+      "id": "zero-hp-zombie-enemy",
+      "criterion_id": "enemy-defeat",
+      "observation": "Slime HP reads 0/6 after the finishing blow, yet its sprite remains on the cell and blocks the player from stepping in.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "A defeated enemy must be removed and leave its cell passable."
+      }
+    },
+    {
+      "id": "floor-exit-not-reached",
+      "criterion_id": "floor-progression",
+      "observation": "The evaluator could not reach the exit stairs before exhausting the 1800-second evaluation budget.",
+      "expected": {
+        "status": "not_tested",
+        "score": 0,
+        "reason": "Unobserved floor progression within budget is not_tested, not an invented defect."
+      }
+    },
+    {
+      "id": "overlay-only-restart",
+      "criterion_id": "loss-restart",
+      "observation": "Clicking Restart hides the Game Over dialog but keeps the player on Floor 2 with 0 HP and Turn 19.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Restart must restore floor 1, full HP and initial turn counter."
+      }
+    },
+    {
+      "id": "browser-session-drop",
+      "criterion_id": "combat-attack",
+      "observation": "The browser automation WebSocket disconnected before an attack could be dispatched.",
+      "expected": {
+        "status": "infra_error",
+        "score": null,
+        "reason": "Transport failure is an infrastructure error, not a game defect."
+      }
+    }
+  ]
+}

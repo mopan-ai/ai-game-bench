@@ -1,0 +1,112 @@
+{
+  "schema_version": "browser-rubric/0.1",
+  "verification": "manual_observation",
+  "total_max": 100,
+  "criteria": [
+    {
+      "id": "ready",
+      "description": "A controllable player, visible dungeon grid, HUD and at least one enemy at start",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "grid-movement",
+      "description": "One key press moves the player one cell on open floor; walls block movement",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-turn",
+      "description": "A completed player turn triggers enemy turns with observable enemy action",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "combat-attack",
+      "description": "Attacking an in-range enemy reduces its HP or defeats it with visible feedback",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-damage",
+      "description": "An enemy attack during the enemy turn visibly reduces player HP",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-defeat",
+      "description": "Defeating an enemy removes it from the grid and leaves its cell passable",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "tactical-ability",
+      "description": "Using a tactical action or pickup visibly changes combat state, HP or cooldown",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "turn-counter",
+      "description": "Turn counter increases on valid turns only, not blocked wall bumps or idle time",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "floor-progression",
+      "description": "Using the exit loads a different second dungeon floor that responds to input",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "loss-restart",
+      "description": "Zero player HP shows defeat/game-over, and restart restores floor 1, HP and turns",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "readability",
+      "description": "Player, enemies, walls, exit, HP and floor/turn HUD remain legible",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "guidance",
+      "description": "Visible instructions match observed movement, combat, ability and restart controls",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "feedback",
+      "description": "Visible feedback distinguishes moves, hits/damage, enemy turns and transitions",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "presentation",
+      "description": "Requested pixel-art dungeon style and unobstructed desktop/mobile-size layout",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "delivery-time",
+      "description": "Observed delivery duration gated by demonstrated basic gameplay",
+      "max_score": 10,
+      "weight": 30,
+      "allow_partial": true
+    }
+  ]
+}
