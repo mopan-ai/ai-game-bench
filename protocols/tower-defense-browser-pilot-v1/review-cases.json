@@ -1,0 +1,86 @@
+{
+  "kind": "hypothetical_review_cases_not_run_evidence",
+  "description": "Authored examples for reviewer discussion; no games were generated, played or judged automatically.",
+  "cases": [
+    {
+      "id": "valid-tower-placement",
+      "criterion_id": "placement",
+      "observation": "Starting gold is 100 and the basic tower costs 50. Clicking an empty build tile places a visible tower on that tile and drops gold to 50.",
+      "expected": {
+        "status": "passed",
+        "score": 10,
+        "reason": "Tower appears on a valid build tile and exact displayed cost is deducted."
+      }
+    },
+    {
+      "id": "path-build-allowed",
+      "criterion_id": "invalid-placement",
+      "observation": "Clicking a tile on the enemy path places a tower directly on the road and deducts 50 gold.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Path tiles must reject placement without deducting gold."
+      }
+    },
+    {
+      "id": "cosmetic-projectiles",
+      "criterion_id": "combat-damage",
+      "observation": "Placed tower fires bolts toward passing enemies, but enemy health bars never drop and no enemy is eliminated or yields gold.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Cosmetic attack animation without actual damage, kills and gold reward fails combat-damage."
+      }
+    },
+    {
+      "id": "silent-base-leak",
+      "criterion_id": "base-leak",
+      "observation": "Three enemies reach the endpoint base and vanish while displayed base lives stay at 10.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Leaking enemies must visibly reduce base lives."
+      }
+    },
+    {
+      "id": "win-not-reached-within-budget",
+      "criterion_id": "win-state",
+      "observation": "Evaluator exhausted the six-session budget on wave 2 without clearing wave 3.",
+      "expected": {
+        "status": "not_tested",
+        "score": 0,
+        "reason": "Unobserved victory within budget is not_tested (zero), not an invented defect or pass."
+      }
+    },
+    {
+      "id": "negative-lives-no-defeat",
+      "criterion_id": "loss-state",
+      "observation": "Base lives fall from 1 to 0 and then -3 while wave 2 enemies continue spawning with no defeat overlay.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Reaching zero lives must show a defeat state and halt gameplay."
+      }
+    },
+    {
+      "id": "stale-towers-after-restart",
+      "criterion_id": "restart",
+      "observation": "Clicking Restart hides the defeat overlay and resets lives, but two towers placed in the prior match remain on the grid.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Restart must clear previously built towers as well as wave, gold, lives and enemies."
+      }
+    },
+    {
+      "id": "browser-session-disconnect",
+      "criterion_id": "wave-spawn",
+      "observation": "Browser automation transport disconnected immediately after clicking Start Wave before any post-click frames were captured.",
+      "expected": {
+        "status": "infra_error",
+        "score": null,
+        "reason": "Evaluator transport failure is an invalid measurement, never a scored game failure."
+      }
+    }
+  ]
+}
