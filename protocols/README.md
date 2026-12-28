@@ -54,3 +54,12 @@ exercise focused pass/fault probes, not a general or independently calibrated ju
   grid puzzle with single-box pushes, blocked pushes, targets, win detection,
   move counter, undo, restart and level progression. The task metadata declares
   `status: proposed`; no fixtures, live run or calibrated evaluation exist yet.
+
+## Tactical roguelike method
+
+- [Tactical roguelike v1](tactical-roguelike-browser-pilot-v1/evaluation.md):
+  turn-based 2D grid dungeon roguelike with orthogonal movement, wall blocking,
+  enemy turns, combat attacks, enemy damage and defeat, active tactical ability
+  or pickup, turn counter, multi-floor progression and defeat/restart. The task
+  metadata declares `status: proposed`; no fixtures, live run or calibrated
+  evaluation exist yet.

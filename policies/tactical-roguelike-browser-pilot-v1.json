@@ -1,0 +1,172 @@
+{
+  "schema_version": "public-policy/0.2",
+  "id": "tactical-roguelike-browser-pilot-v1",
+  "task": {
+    "kind": "browser_protocol",
+    "path": "tactical-roguelike-browser-pilot-v1",
+    "version": "0.1.0",
+    "instruction_sha256": "dd10f44025878dbaee8b1488ba87f7c8a874ab8da56dadc91d35a72e30962bf3",
+    "rubric_sha256": "14793e2771c6695713b91734f615f31648e930e1b21ef290c6e756d551dd3cb7",
+    "verifier_sha256": "85bad40a70c7078ff21c9cb55106e48f2f7c74a7bb9a42667fe50c4dd5bc8a87"
+  },
+  "prompt_mode": "full_instruction",
+  "attempt_limit": 1,
+  "timeout_seconds": 3600,
+  "allow_followups": true,
+  "allow_repairs": false,
+  "artifact_kinds": [
+    "public_url"
+  ],
+  "criteria": [
+    {
+      "id": "ready",
+      "description": "A controllable player, visible dungeon grid, HUD and at least one enemy at start",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "grid-movement",
+      "description": "One key press moves the player one cell on open floor; walls block movement",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-turn",
+      "description": "A completed player turn triggers enemy turns with observable enemy action",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "combat-attack",
+      "description": "Attacking an in-range enemy reduces its HP or defeats it with visible feedback",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-damage",
+      "description": "An enemy attack during the enemy turn visibly reduces player HP",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-defeat",
+      "description": "Defeating an enemy removes it from the grid and leaves its cell passable",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "tactical-ability",
+      "description": "Using a tactical action or pickup visibly changes combat state, HP or cooldown",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "turn-counter",
+      "description": "Turn counter increases on valid turns only, not blocked wall bumps or idle time",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "floor-progression",
+      "description": "Using the exit loads a different second dungeon floor that responds to input",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "loss-restart",
+      "description": "Zero player HP shows defeat/game-over, and restart restores floor 1, HP and turns",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "readability",
+      "description": "Player, enemies, walls, exit, HP and floor/turn HUD remain legible",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "guidance",
+      "description": "Visible instructions match observed movement, combat, ability and restart controls",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "feedback",
+      "description": "Visible feedback distinguishes moves, hits/damage, enemy turns and transitions",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "presentation",
+      "description": "Requested pixel-art dungeon style and unobstructed desktop/mobile-size layout",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "delivery-time",
+      "description": "Observed delivery duration gated by demonstrated basic gameplay",
+      "max_score": 10,
+      "weight": 30,
+      "allow_partial": true
+    }
+  ],
+  "total_max": 100,
+  "time_score": {
+    "criterion_id": "delivery-time",
+    "full_credit_seconds": 300,
+    "required_passes": [
+      "ready",
+      "grid-movement",
+      "enemy-turn",
+      "combat-attack"
+    ]
+  },
+  "limitations": [
+    "Contributor method proposal; no maintainer acceptance, live run or calibrated gameplay verification is claimed.",
+    "Browser observation protocol, not an executable Harbor task or unattended creator adapter.",
+    "Only ordinary user interfaces and public documentation; no privileged backend/account data.",
+    "Numeric export checks cannot verify observation truth, control timing or subjective ratings.",
+    "Same-operator creation/evaluation is non-blind; disclose affiliation and context exposure.",
+    "Costs are reported separately and may be unknown; not comparable to historical 40/20/20/20 totals.",
+    "Remote URL/build labels are not byte-frozen game artifacts.",
+    "Evaluator configuration and core success are structural disclosures, not verified gameplay or calibrated judge accuracy.",
+    "Generation timeout scores zero; auth and measurement errors remain null."
+  ],
+  "measurement": {
+    "core_criteria": [
+      "ready",
+      "grid-movement",
+      "enemy-turn",
+      "combat-attack",
+      "enemy-damage",
+      "enemy-defeat",
+      "tactical-ability",
+      "turn-counter",
+      "floor-progression",
+      "loss-restart"
+    ],
+    "allowed_access": [
+      "visible_ui",
+      "screenshot_only"
+    ],
+    "evaluation_budget_seconds": 1800,
+    "session_limit": 6,
+    "viewport_width": 1280,
+    "viewport_height": 800,
+    "clock": "realtime"
+  }
+}
