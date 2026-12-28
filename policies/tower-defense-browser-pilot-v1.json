@@ -1,0 +1,172 @@
+{
+  "schema_version": "public-policy/0.2",
+  "id": "tower-defense-browser-pilot-v1",
+  "task": {
+    "kind": "browser_protocol",
+    "path": "tower-defense-browser-pilot-v1",
+    "version": "0.1.0",
+    "instruction_sha256": "2fa553dfb184b4ad917d7a02c849216c23c6d31752a4b933abbbf43e51380154",
+    "rubric_sha256": "473991cac52e19c1b61bdbcd925f3434abad277793e70391ca0a1ad6d906ad4c",
+    "verifier_sha256": "ade3d2d38035dd19471c2e50f647aabe46853a8755250c353577b521d04205a4"
+  },
+  "prompt_mode": "full_instruction",
+  "attempt_limit": 1,
+  "timeout_seconds": 3600,
+  "allow_followups": true,
+  "allow_repairs": false,
+  "artifact_kinds": [
+    "public_url"
+  ],
+  "criteria": [
+    {
+      "id": "ready",
+      "description": "Visible path, buildable tiles, base, HUD and playable start state",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "placement",
+      "description": "Selecting a valid empty build tile with enough gold places a tower and deducts its cost",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "invalid-placement",
+      "description": "Path tiles, occupied tiles and insufficient gold reject placement without deducting gold",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "wave-spawn",
+      "description": "Starting a wave spawns enemies that move along the visible path toward the base",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "combat-damage",
+      "description": "Placed towers attack enemies in range, reduce HP, kill enemies and grant gold",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "base-leak",
+      "description": "An unstopped enemy reaching the base reduces base lives visibly",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "wave-progression",
+      "description": "Clearing wave 1 advances to subsequent distinct waves across at least three waves",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "win-state",
+      "description": "Clearing the final wave shows a clear victory state and stops spawning",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "loss-state",
+      "description": "Base lives reaching zero shows a clear defeat state and halts active play",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "restart",
+      "description": "Restart restores wave 1, starting gold, full lives and clears towers and enemies",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "readability",
+      "description": "Path, build tiles, towers, enemies, attacks and HUD remain legible",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "guidance",
+      "description": "Visible controls, tower cost and wave instructions match observed behavior",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "feedback",
+      "description": "Visible feedback distinguishes placement, rejection, attacks, leaks and end states",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "presentation",
+      "description": "Requested pixel-art style and unobstructed desktop/mobile-size layout",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "delivery-time",
+      "description": "Observed delivery duration gated by demonstrated basic gameplay",
+      "max_score": 10,
+      "weight": 30,
+      "allow_partial": true
+    }
+  ],
+  "total_max": 100,
+  "time_score": {
+    "criterion_id": "delivery-time",
+    "full_credit_seconds": 300,
+    "required_passes": [
+      "ready",
+      "placement",
+      "wave-spawn",
+      "combat-damage"
+    ]
+  },
+  "limitations": [
+    "Contributor method proposal; no maintainer acceptance, live run or calibrated gameplay verification is claimed.",
+    "Browser observation protocol, not an executable Harbor task or unattended creator adapter.",
+    "Only ordinary user interfaces and public documentation; no privileged backend/account data.",
+    "Numeric export checks cannot verify observation truth, control timing or subjective ratings.",
+    "Same-operator creation/evaluation is non-blind; disclose affiliation and context exposure.",
+    "Costs are reported separately and may be unknown; not comparable to historical 40/20/20/20 totals.",
+    "Remote URL/build labels are not byte-frozen game artifacts.",
+    "Evaluator configuration and core success are structural disclosures, not verified gameplay or calibrated judge accuracy.",
+    "Generation timeout scores zero; auth and measurement errors remain null."
+  ],
+  "measurement": {
+    "core_criteria": [
+      "ready",
+      "placement",
+      "invalid-placement",
+      "wave-spawn",
+      "combat-damage",
+      "base-leak",
+      "wave-progression",
+      "win-state",
+      "loss-state",
+      "restart"
+    ],
+    "allowed_access": [
+      "visible_ui",
+      "screenshot_only"
+    ],
+    "evaluation_budget_seconds": 1800,
+    "session_limit": 6,
+    "viewport_width": 1280,
+    "viewport_height": 800,
+    "clock": "realtime"
+  }
+}

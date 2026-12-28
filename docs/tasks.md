@@ -15,6 +15,7 @@ working creator adapter or a calibrated gameplay judge.
 | 3D racing | [Browser method v2](../protocols/racing-3d-browser-pilot-v2/evaluation.md) | [racing-3d-browser-pilot-v2](../policies/racing-3d-browser-pilot-v2.json) | [Report 007 evidence and review](../reports/README.md#accepted-evidence); accepted as a development pilot; later R03, R07 and R08 evidence is retrospective |
 | Box-pushing puzzle | [Browser method v1](../protocols/box-push-browser-pilot-v1/evaluation.md) | [box-push-browser-pilot-v1](../policies/box-push-browser-pilot-v1.json) | Proposed method; no fixtures, live run or accepted evidence |
 | Tactical roguelike | [Browser method v1](../protocols/tactical-roguelike-browser-pilot-v1/evaluation.md) | [tactical-roguelike-browser-pilot-v1](../policies/tactical-roguelike-browser-pilot-v1.json) | Proposed method; no fixtures, live run or accepted evidence |
+| 2D tower defense | [Browser method v1](../protocols/tower-defense-browser-pilot-v1/evaluation.md) | [tower-defense-browser-pilot-v1](../policies/tower-defense-browser-pilot-v1.json) | Proposed method; hypothetical review cases only, no fixtures, live run or accepted evidence |
 
 ## Web 3D creation suite
 

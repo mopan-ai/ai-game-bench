@@ -63,3 +63,11 @@ exercise focused pass/fault probes, not a general or independently calibrated ju
   or pickup, turn counter, multi-floor progression and defeat/restart. The task
   metadata declares `status: proposed`; no fixtures, live run or calibrated
   evaluation exist yet.
+## 2D tower defense method
+
+- [2D tower defense v1](tower-defense-browser-pilot-v1/evaluation.md): top-down
+  grid strategy game with tower placement, invalid-placement rejection, enemy
+  waves along a fixed path, tower range combat and gold rewards, base leaks,
+  multi-wave progression, win/loss states and restart. The task metadata declares
+  `status: proposed`; only hypothetical [review cases](tower-defense-browser-pilot-v1/review-cases.json)
+  exist, with no fixtures, live run or calibrated evaluation yet.
