@@ -1,0 +1,172 @@
+{
+  "schema_version": "public-policy/0.2",
+  "id": "space-shooter-browser-pilot-v1",
+  "task": {
+    "kind": "browser_protocol",
+    "path": "space-shooter-browser-pilot-v1",
+    "version": "0.1.0",
+    "instruction_sha256": "db994a182cddd39d14ea88de41210c4396f0a9eaea4bfe6298a13d7b51d20467",
+    "rubric_sha256": "1dd3c5f0b06268d283cf7adc1e47ab5bfba664d1270c1233258e0562930fa299",
+    "verifier_sha256": "e9c5b894a2983dc2a45a8430649c40bca01c55a9c98ffbd72ab1449544fad6d8"
+  },
+  "prompt_mode": "full_instruction",
+  "attempt_limit": 1,
+  "timeout_seconds": 3600,
+  "allow_followups": true,
+  "allow_repairs": false,
+  "artifact_kinds": [
+    "public_url"
+  ],
+  "criteria": [
+    {
+      "id": "ready",
+      "description": "A controllable player ship, starfield arena, HUD and initial enemies at start",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "ship-movement",
+      "description": "Arrow keys or WASD move the ship in all four directions while staying inside arena bounds",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "player-firing",
+      "description": "Pressing Space or clicking fires visible player projectiles forward from the ship",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-hit-defeat",
+      "description": "Player projectiles hit enemies with visible feedback and remove defeated enemies",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "score-update",
+      "description": "Defeating enemies visibly increases score while idle time without defeats does not",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-hazard",
+      "description": "Colliding with an enemy or taking enemy fire visibly reduces player HP or shield",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-motion",
+      "description": "Enemies move autonomously across the arena or fire projectiles during active play",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "powerup-effect",
+      "description": "Collecting a visible pickup produces an observable weapon, shield or HP change",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "wave-progression",
+      "description": "Clearing wave 1 advances the wave counter to wave 2 and spawns a new enemy formation",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "gameover-restart",
+      "description": "Zero player HP shows game over and halts play; restart restores wave 1, score 0 and full HP",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "readability",
+      "description": "Player ship, enemies, projectiles, pickups and score/HP/wave HUD remain legible",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "guidance",
+      "description": "Visible instructions accurately match observed movement, firing, pickup and restart controls",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "feedback",
+      "description": "Visible feedback distinguishes firing, hits/explosions, player damage, pickups and transitions",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "presentation",
+      "description": "Requested neon-starfield pixel arcade style and unobstructed desktop/mobile-size layout",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "delivery-time",
+      "description": "Observed delivery duration gated by demonstrated basic gameplay",
+      "max_score": 10,
+      "weight": 30,
+      "allow_partial": true
+    }
+  ],
+  "total_max": 100,
+  "time_score": {
+    "criterion_id": "delivery-time",
+    "full_credit_seconds": 300,
+    "required_passes": [
+      "ready",
+      "ship-movement",
+      "player-firing",
+      "enemy-hit-defeat"
+    ]
+  },
+  "limitations": [
+    "Contributor method proposal; no maintainer acceptance, live run or calibrated gameplay verification is claimed.",
+    "Browser observation protocol, not an executable Harbor task or unattended creator adapter.",
+    "Only ordinary user interfaces and public documentation; no privileged backend/account data.",
+    "Numeric export checks cannot verify observation truth, control timing or subjective ratings.",
+    "Same-operator creation/evaluation is non-blind; disclose affiliation and context exposure.",
+    "Costs are reported separately and may be unknown; not comparable to historical 40/20/20/20 totals.",
+    "Remote URL/build labels are not byte-frozen game artifacts.",
+    "Evaluator configuration and core success are structural disclosures, not verified gameplay or calibrated judge accuracy.",
+    "Generation timeout scores zero; auth and measurement errors remain null."
+  ],
+  "measurement": {
+    "core_criteria": [
+      "ready",
+      "ship-movement",
+      "player-firing",
+      "enemy-hit-defeat",
+      "score-update",
+      "enemy-hazard",
+      "enemy-motion",
+      "powerup-effect",
+      "wave-progression",
+      "gameover-restart"
+    ],
+    "allowed_access": [
+      "visible_ui",
+      "screenshot_only"
+    ],
+    "evaluation_budget_seconds": 1800,
+    "session_limit": 6,
+    "viewport_width": 1280,
+    "viewport_height": 800,
+    "clock": "realtime"
+  }
+}
