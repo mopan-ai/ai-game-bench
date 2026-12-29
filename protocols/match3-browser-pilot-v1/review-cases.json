@@ -1,0 +1,76 @@
+{
+  "kind": "hypothetical_review_cases_not_run_evidence",
+  "description": "Authored examples for reviewer discussion; no games were generated, played or judged automatically.",
+  "cases": [
+    {
+      "id": "valid-clear-and-refill",
+      "criterion_id": "gravity-refill",
+      "observation": "After swapping (4,2) and (4,3) clears three red gems in row 4, the gems above drop one row into row 4 and three new gems fill row 0 with no empty cells remaining.",
+      "expected": {
+        "status": "passed",
+        "score": 10,
+        "reason": "Upper tiles dropped cleanly into cleared slots and new tiles refilled the top without leaving holes."
+      }
+    },
+    {
+      "id": "invalid-swap-deducts-move",
+      "criterion_id": "invalid-swap-reject",
+      "observation": "Swapping two adjacent tiles that create no 3+ match bounces both tiles back, but remaining moves still drops from 15 to 14.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Rejected non-matching swaps must not consume a move."
+      }
+    },
+    {
+      "id": "cascade-drains-multiple-moves",
+      "criterion_id": "move-counter",
+      "observation": "A single valid swap triggers a 2-step gravity cascade, and the remaining move counter drops by 3 instead of 1.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Each valid player swap may deduct only 1 move regardless of cascade length."
+      }
+    },
+    {
+      "id": "stuck-empty-cells-after-clear",
+      "criterion_id": "gravity-refill",
+      "observation": "Three blue tiles vanish and score rises from 0 to 30, but the three cleared cells remain black empty squares and upper tiles never fall.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Gravity must drop upper tiles and refill the board after every match clear."
+      }
+    },
+    {
+      "id": "level-2-not-reached-in-budget",
+      "criterion_id": "level-progression",
+      "observation": "The evaluator could not accumulate enough points to reach Level 1's target score before exhausting the 1800-second evaluation budget.",
+      "expected": {
+        "status": "not_tested",
+        "score": 0,
+        "reason": "Unobserved level progression within budget is not_tested, not an invented defect."
+      }
+    },
+    {
+      "id": "overlay-only-restart",
+      "criterion_id": "restart-reset",
+      "observation": "Clicking Restart hides the Out of Moves modal, but the HUD still displays Level 2, Score 420 and Moves 0.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Restart must restore Level 1, initial score and full starting moves."
+      }
+    },
+    {
+      "id": "browser-session-drop",
+      "criterion_id": "match-clear",
+      "observation": "The browser automation WebSocket disconnected while attempting to dispatch the tile swap click.",
+      "expected": {
+        "status": "infra_error",
+        "score": null,
+        "reason": "Transport failure is an infrastructure error, not a game defect."
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "browser-rubric/0.1",
+  "verification": "manual_observation",
+  "total_max": 100,
+  "criteria": [
+    {
+      "id": "ready",
+      "description": "A visible playable tile grid with distinct tile types, HUD and working input at start",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "tile-swap",
+      "description": "Clicking or dragging two orthogonally adjacent tiles swaps them visibly on the grid",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "invalid-swap-reject",
+      "description": "An adjacent swap creating no 3+ match reverts both tiles without reducing moves",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "match-clear",
+      "description": "A horizontal or vertical 3+ match removes matched tiles and increases the score",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "gravity-refill",
+      "description": "Upper tiles drop into cleared spaces and new tiles refill the grid with no stuck holes",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "move-counter",
+      "description": "Remaining moves decrease by 1 on valid swaps only, not invalid swaps or idle time",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "special-or-combo",
+      "description": "A 4+ match or cascade chain triggers a visible special tile or combo bonus feedback",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "level-progression",
+      "description": "Reaching the target score loads level 2 with a new target or layout that accepts input",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "loss-state",
+      "description": "Exhausting remaining moves below the target score shows defeat and halts board swaps",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "restart-reset",
+      "description": "Restart clears the end state and restores level 1, initial score and full starting moves",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "readability",
+      "description": "Tile colors/shapes, selection highlight, score, target, level and moves remain legible",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "guidance",
+      "description": "Visible instructions accurately match observed swap, goal, special/combo and restart controls",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "feedback",
+      "description": "Visible feedback distinguishes selection, clears, rejected swaps, combos and transitions",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "presentation",
+      "description": "Requested pixel gem/candy style and unobstructed desktop/mobile-size layout",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "delivery-time",
+      "description": "Observed delivery duration gated by demonstrated basic gameplay",
+      "max_score": 10,
+      "weight": 30,
+      "allow_partial": true
+    }
+  ]
+}

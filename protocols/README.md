@@ -63,3 +63,12 @@ exercise focused pass/fault probes, not a general or independently calibrated ju
   or pickup, turn counter, multi-floor progression and defeat/restart. The task
   metadata declares `status: proposed`; no fixtures, live run or calibrated
   evaluation exist yet.
+
+## Match-3 tile puzzle method
+
+- [Match-3 tile puzzle v1](match3-browser-pilot-v1/evaluation.md):
+  turn-based 2D grid match-3 puzzle with orthogonal tile swaps, invalid-swap
+  rejection, 3+ match clearing, gravity refill, move-counter accounting, 4+
+  special tiles or combo feedback, multi-level target progression, out-of-moves
+  loss detection and full restart reset. The task metadata declares
+  `status: proposed`; no fixtures, live run or calibrated evaluation exist yet.
