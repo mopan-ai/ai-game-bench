@@ -63,3 +63,12 @@ exercise focused pass/fault probes, not a general or independently calibrated ju
   or pickup, turn counter, multi-floor progression and defeat/restart. The task
   metadata declares `status: proposed`; no fixtures, live run or calibrated
   evaluation exist yet.
+
+## Space shooter arcade method
+
+- [Space shooter arcade v1](space-shooter-browser-pilot-v1/evaluation.md):
+  real-time 2D top-down vertical space shooter with bounded four-way ship
+  movement, player firing, enemy hit/defeat, score updates, enemy motion and
+  hazards, collectible power-up effects, multi-wave progression and
+  game-over/restart. The task metadata declares `status: proposed`; no
+  fixtures, live run or calibrated evaluation exist yet.

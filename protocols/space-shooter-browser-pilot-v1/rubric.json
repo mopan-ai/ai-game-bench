@@ -1,0 +1,112 @@
+{
+  "schema_version": "browser-rubric/0.1",
+  "verification": "manual_observation",
+  "total_max": 100,
+  "criteria": [
+    {
+      "id": "ready",
+      "description": "A controllable player ship, starfield arena, HUD and initial enemies at start",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "ship-movement",
+      "description": "Arrow keys or WASD move the ship in all four directions while staying inside arena bounds",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "player-firing",
+      "description": "Pressing Space or clicking fires visible player projectiles forward from the ship",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-hit-defeat",
+      "description": "Player projectiles hit enemies with visible feedback and remove defeated enemies",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "score-update",
+      "description": "Defeating enemies visibly increases score while idle time without defeats does not",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-hazard",
+      "description": "Colliding with an enemy or taking enemy fire visibly reduces player HP or shield",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "enemy-motion",
+      "description": "Enemies move autonomously across the arena or fire projectiles during active play",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "powerup-effect",
+      "description": "Collecting a visible pickup produces an observable weapon, shield or HP change",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "wave-progression",
+      "description": "Clearing wave 1 advances the wave counter to wave 2 and spawns a new enemy formation",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "gameover-restart",
+      "description": "Zero player HP shows game over and halts play; restart restores wave 1, score 0 and full HP",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "readability",
+      "description": "Player ship, enemies, projectiles, pickups and score/HP/wave HUD remain legible",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "guidance",
+      "description": "Visible instructions accurately match observed movement, firing, pickup and restart controls",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "feedback",
+      "description": "Visible feedback distinguishes firing, hits/explosions, player damage, pickups and transitions",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "presentation",
+      "description": "Requested neon-starfield pixel arcade style and unobstructed desktop/mobile-size layout",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "delivery-time",
+      "description": "Observed delivery duration gated by demonstrated basic gameplay",
+      "max_score": 10,
+      "weight": 30,
+      "allow_partial": true
+    }
+  ]
+}

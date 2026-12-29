@@ -1,0 +1,76 @@
+{
+  "kind": "hypothetical_review_cases_not_run_evidence",
+  "description": "Authored examples for reviewer discussion; no games were generated, played or judged automatically.",
+  "cases": [
+    {
+      "id": "valid-hit-and-wave-advance",
+      "criterion_id": "wave-progression",
+      "observation": "Destroying the final red scout in Wave 1 triggers an explosion, raises score from 400 to 500, flashes a Wave 2 banner and spawns a new V-shaped formation of faster enemies.",
+      "expected": {
+        "status": "passed",
+        "score": 10,
+        "reason": "Clearing Wave 1 advanced the wave counter and spawned a fresh responsive Wave 2 formation."
+      }
+    },
+    {
+      "id": "ship-exits-arena-bounds",
+      "criterion_id": "ship-movement",
+      "observation": "Holding Left for 1.5 seconds flies the player ship completely past the left border of the canvas until it disappears off-screen.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Player ship movement must stay clamped within the visible arena boundaries."
+      }
+    },
+    {
+      "id": "ghost-bullets-no-collision",
+      "criterion_id": "enemy-hit-defeat",
+      "observation": "Holding Space fires cyan laser bolts straight through the center of descending enemy ships without any flash, explosion or removal.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Player projectiles must register collisions and defeat enemies."
+      }
+    },
+    {
+      "id": "harmless-enemy-collision",
+      "criterion_id": "enemy-hazard",
+      "observation": "Steering the player ship directly into three descending enemies and two enemy bullets leaves player HP unchanged at 100/100.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Enemy collisions or projectiles must visibly reduce player HP or shield."
+      }
+    },
+    {
+      "id": "rare-pickup-not-observed-in-budget",
+      "criterion_id": "powerup-effect",
+      "observation": "No enemy dropped a collectible pickup during waves 1–2 before the evaluator exhausted the 1800-second evaluation budget.",
+      "expected": {
+        "status": "not_tested",
+        "score": 0,
+        "reason": "Unobserved pickup drop within budget is not_tested, not a fabricated gameplay defect."
+      }
+    },
+    {
+      "id": "overlay-only-restart",
+      "criterion_id": "gameover-restart",
+      "observation": "Clicking Play Again hides the Game Over banner but keeps Wave 2 active with Score 650 and HP 0.",
+      "expected": {
+        "status": "failed",
+        "score": 0,
+        "reason": "Restart must restore Wave 1, Score 0 and full starting HP."
+      }
+    },
+    {
+      "id": "browser-session-drop",
+      "criterion_id": "player-firing",
+      "observation": "The browser automation session disconnected before the Space key press could be delivered.",
+      "expected": {
+        "status": "infra_error",
+        "score": null,
+        "reason": "Transport failure is an infrastructure error, not a game defect."
+      }
+    }
+  ]
+}

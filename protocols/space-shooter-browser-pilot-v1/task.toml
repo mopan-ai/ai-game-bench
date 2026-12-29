@@ -1,0 +1,7 @@
+[task]
+name = "create-space-shooter-zh"
+version = "0.1.0"
+
+[protocol]
+mode = "browser_observation"
+status = "proposed"
