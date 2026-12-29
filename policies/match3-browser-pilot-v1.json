@@ -1,0 +1,172 @@
+{
+  "schema_version": "public-policy/0.2",
+  "id": "match3-browser-pilot-v1",
+  "task": {
+    "kind": "browser_protocol",
+    "path": "match3-browser-pilot-v1",
+    "version": "0.1.0",
+    "instruction_sha256": "5727671447ba070cf98116f819ee21f0a8e2339b08b34cdb43e57bef304ce945",
+    "rubric_sha256": "e0ab7c7943e2faa05986df93287b328e08d7d70c9f96f05be5baa05a4da4bb9a",
+    "verifier_sha256": "78f7a995a564639a0125de3950e483b0918f7469773dc0255debbff0c9e0769b"
+  },
+  "prompt_mode": "full_instruction",
+  "attempt_limit": 1,
+  "timeout_seconds": 3600,
+  "allow_followups": true,
+  "allow_repairs": false,
+  "artifact_kinds": [
+    "public_url"
+  ],
+  "criteria": [
+    {
+      "id": "ready",
+      "description": "A visible playable tile grid with distinct tile types, HUD and working input at start",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "tile-swap",
+      "description": "Clicking or dragging two orthogonally adjacent tiles swaps them visibly on the grid",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "invalid-swap-reject",
+      "description": "An adjacent swap creating no 3+ match reverts both tiles without reducing moves",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "match-clear",
+      "description": "A horizontal or vertical 3+ match removes matched tiles and increases the score",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "gravity-refill",
+      "description": "Upper tiles drop into cleared spaces and new tiles refill the grid with no stuck holes",
+      "max_score": 10,
+      "weight": 8,
+      "allow_partial": false
+    },
+    {
+      "id": "move-counter",
+      "description": "Remaining moves decrease by 1 on valid swaps only, not invalid swaps or idle time",
+      "max_score": 10,
+      "weight": 4,
+      "allow_partial": false
+    },
+    {
+      "id": "special-or-combo",
+      "description": "A 4+ match or cascade chain triggers a visible special tile or combo bonus feedback",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "level-progression",
+      "description": "Reaching the target score loads level 2 with a new target or layout that accepts input",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "loss-state",
+      "description": "Exhausting remaining moves below the target score shows defeat and halts board swaps",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "restart-reset",
+      "description": "Restart clears the end state and restores level 1, initial score and full starting moves",
+      "max_score": 10,
+      "weight": 6,
+      "allow_partial": false
+    },
+    {
+      "id": "readability",
+      "description": "Tile colors/shapes, selection highlight, score, target, level and moves remain legible",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "guidance",
+      "description": "Visible instructions accurately match observed swap, goal, special/combo and restart controls",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "feedback",
+      "description": "Visible feedback distinguishes selection, clears, rejected swaps, combos and transitions",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "presentation",
+      "description": "Requested pixel gem/candy style and unobstructed desktop/mobile-size layout",
+      "max_score": 10,
+      "weight": 2.5,
+      "allow_partial": true
+    },
+    {
+      "id": "delivery-time",
+      "description": "Observed delivery duration gated by demonstrated basic gameplay",
+      "max_score": 10,
+      "weight": 30,
+      "allow_partial": true
+    }
+  ],
+  "total_max": 100,
+  "time_score": {
+    "criterion_id": "delivery-time",
+    "full_credit_seconds": 300,
+    "required_passes": [
+      "ready",
+      "tile-swap",
+      "match-clear",
+      "gravity-refill"
+    ]
+  },
+  "limitations": [
+    "Contributor method proposal; no maintainer acceptance, live run or calibrated gameplay verification is claimed.",
+    "Browser observation protocol, not an executable Harbor task or unattended creator adapter.",
+    "Only ordinary user interfaces and public documentation; no privileged backend/account data.",
+    "Numeric export checks cannot verify observation truth, control timing or subjective ratings.",
+    "Same-operator creation/evaluation is non-blind; disclose affiliation and context exposure.",
+    "Costs are reported separately and may be unknown; not comparable to historical 40/20/20/20 totals.",
+    "Remote URL/build labels are not byte-frozen game artifacts.",
+    "Evaluator configuration and core success are structural disclosures, not verified gameplay or calibrated judge accuracy.",
+    "Generation timeout scores zero; auth and measurement errors remain null."
+  ],
+  "measurement": {
+    "core_criteria": [
+      "ready",
+      "tile-swap",
+      "invalid-swap-reject",
+      "match-clear",
+      "gravity-refill",
+      "move-counter",
+      "special-or-combo",
+      "level-progression",
+      "loss-state",
+      "restart-reset"
+    ],
+    "allowed_access": [
+      "visible_ui",
+      "screenshot_only"
+    ],
+    "evaluation_budget_seconds": 1800,
+    "session_limit": 6,
+    "viewport_width": 1280,
+    "viewport_height": 800,
+    "clock": "realtime"
+  }
+}
